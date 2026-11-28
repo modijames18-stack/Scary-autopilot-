@@ -2193,6 +2193,19 @@
       "visual_scene_count": 7,
       "failed_stage": "scene footage and rendering",
       "error": "No unused stock footage passed the relevance check for narration scene 2: ['harmful algal bloom river monitoring', 'mineral runoff water testing riverbank']. Refusing repeated or unrelated filler footage."
+    },
+    {
+      "time": "2026-11-28T22:01:31Z",
+      "github_run_id": "46194437780",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Water scarcity and drying rivers",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene planning could not complete safely: Gemini API timed out after bounded retries. Check provider availability or configure ANTHROPIC_API_KEY with AI_PROVIDER=anthropic."
     }
   ]
 }
