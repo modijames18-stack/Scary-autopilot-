@@ -67,13 +67,22 @@ class FootageDiversityTests(unittest.TestCase):
         calls = []
 
         def fake_fetch(keywords, fmt, need, width, height, topic=None,
-                       used_ids=None, segment_prefix="seg", scene_text=None):
+                       used_ids=None, segment_prefix="seg", scene_text=None,
+                       return_audit=False):
             calls.append((segment_prefix, used_ids, scene_text))
             source_id = "px1" if len(calls) == 1 else "px2"
             if len(calls) > 1:
                 self.assertIn("px1", used_ids)
             used_ids.add(source_id)
-            return [(f"{segment_prefix}_00.mp4", 7.0)]
+            clips = [(f"{segment_prefix}_00.mp4", 7.0)]
+            audit = [{
+                "source_id": source_id,
+                "provider": "pixabay",
+                "file": f"{segment_prefix}_00.mp4",
+                "duration_seconds": 7.0,
+                "search_keywords": list(keywords),
+            }]
+            return (clips, audit) if return_audit else clips
 
         meta = {
             "topic": "Climate change, extreme weather and food security",
@@ -99,6 +108,33 @@ class FootageDiversityTests(unittest.TestCase):
         self.assertIn("scene_02_clip_00.mp4", scene_two)
         self.assertEqual(meta["visual_clip_audit"][0]["source_ids"], ["px1"])
         self.assertEqual(meta["visual_clip_audit"][1]["source_ids"], ["px2"])
+
+    def test_build_video_refuses_to_repeat_when_unique_scene_footage_is_too_short(self):
+        meta = {
+            "topic": "Water scarcity and drying rivers",
+            "visual_scenes": [
+                {"text": "FACT: Reservoir levels are falling.", "keywords": ["low reservoir", "water monitoring"]},
+            ],
+        }
+
+        def fake_fetch(keywords, fmt, need, width, height, topic=None,
+                       used_ids=None, segment_prefix="seg", scene_text=None,
+                       return_audit=False):
+            clips = [(f"{segment_prefix}_00.mp4", 7.0)]
+            audit = [{
+                "source_id": "px-water-1",
+                "provider": "pixabay",
+                "file": f"{segment_prefix}_00.mp4",
+                "duration_seconds": 7.0,
+                "search_keywords": list(keywords),
+            }]
+            return (clips, audit) if return_audit else clips
+
+        with tempfile.TemporaryDirectory() as folder:
+            with patch.object(autopilot, "WORK", Path(folder)):
+                with patch.object(autopilot, "fetch_clips", side_effect=fake_fetch):
+                    with self.assertRaisesRegex(RuntimeError, "Refusing to loop or pad"):
+                        autopilot.build_video("short", meta, 20.0)
 
     def test_episode_review_manifest_preserves_script_sources_scenes_and_caption_reference(self):
         meta = {
