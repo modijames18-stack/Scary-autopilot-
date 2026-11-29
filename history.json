@@ -2261,6 +2261,19 @@
       "visual_scene_count": 6,
       "failed_stage": "scene footage and rendering",
       "error": "Only 7.0s of unique, scene-matched footage is available for narration scene 5 (11.8s required). Refusing to loop or pad the scene with repeated clips."
+    },
+    {
+      "time": "2026-11-29T13:22:16Z",
+      "github_run_id": "46266994289",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Global AI governance and concentration of power",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "script and evidence validation",
+      "error": "SOLUTIONS section must name at least two concrete actions, such as conserving, repairing, monitoring, funding, regulating, training, or restoring."
     }
   ]
 }
