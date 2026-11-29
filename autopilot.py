@@ -1398,11 +1398,14 @@ def find_candidates(keywords, fmt, W, topic=None, scene_text=None):
     return candidates
 
 
-def fetch_clips(keywords, fmt, need, W, H, topic=None, used_ids=None, segment_prefix="seg", scene_text=None):
-    """Fetch relevant clips with unique filenames and narration-scene subject checks."""
+def fetch_clips(
+    keywords, fmt, need, W, H, topic=None, used_ids=None,
+    segment_prefix="seg", scene_text=None, return_audit=False,
+):
+    """Fetch unique scene-matched clips and optionally return source-level audit metadata."""
     max_clips = 12 if fmt == "short" else 36
     order = find_candidates(keywords, fmt, W, topic=topic, scene_text=scene_text)
-    clips, seen, total = [], set(), 0.0
+    clips, clip_audit, seen, total = [], [], set(), 0.0
     used_ids = used_ids if used_ids is not None else set()
     for vid_id, link, vdur in order:
         if vid_id in seen or vid_id in used_ids or len(clips) >= max_clips or total >= need + 2:
@@ -1427,6 +1430,17 @@ def fetch_clips(keywords, fmt, need, W, H, topic=None, used_ids=None, segment_pr
                 "-pix_fmt", "yuv420p", seg.name,
             ])
             clips.append((seg.name, duration))
+            clip_audit.append({
+                "source_id": vid_id,
+                "provider": (
+                    "pixabay" if vid_id.startswith("px")
+                    else "pexels" if vid_id.startswith("pe")
+                    else "unknown"
+                ),
+                "file": seg.name,
+                "duration_seconds": round(duration, 2),
+                "search_keywords": list(keywords),
+            })
             total += duration
             # Exclude this provider clip from every later narration scene.
             used_ids.add(vid_id)
@@ -1434,7 +1448,7 @@ def fetch_clips(keywords, fmt, need, W, H, topic=None, used_ids=None, segment_pr
             print("Clip download or conversion failed:", type(exc).__name__)
         finally:
             raw.unlink(missing_ok=True)
-    return clips
+    return (clips, clip_audit) if return_audit else clips
 
 
 def build_video(fmt, meta, duration):
@@ -1450,30 +1464,40 @@ def build_video(fmt, meta, duration):
     for scene_no, (scene, count) in enumerate(zip(scenes, word_counts), 1):
         scene_duration = duration * count / total_words
         previously_used = set(used_clip_ids)
-        clips = fetch_clips(
+        clips, clip_records = fetch_clips(
             scene["keywords"], fmt, scene_duration, W, H,
             topic=meta.get("topic"),
             used_ids=used_clip_ids,
             segment_prefix=f"scene_{scene_no:02}_clip",
             scene_text=scene["text"],
+            return_audit=True,
         )
         if not clips:
             raise RuntimeError(
                 f"No unused stock footage passed the relevance check for narration scene {scene_no}: "
                 f"{scene['keywords']}. Refusing repeated or unrelated filler footage."
             )
+        required_coverage = scene_duration + 0.2
+        available_duration = sum(clip_duration for _, clip_duration in clips)
+        if available_duration + 1e-6 < required_coverage:
+            raise RuntimeError(
+                f"Only {available_duration:.1f}s of unique, scene-matched footage is available "
+                f"for narration scene {scene_no} ({scene_duration:.1f}s required). "
+                "Refusing to loop or pad the scene with repeated clips."
+            )
         audit.append({
             "scene": scene_no,
             "matched_clip_count": len(clips),
             "source_ids": sorted(used_clip_ids - previously_used),
             "searches": list(scene["keywords"]),
+            "clips": clip_records,
         })
-        scene_entries, covered, index = [], 0.0, 0
-        while covered < scene_duration + 0.2:
-            name, clip_duration = clips[index % len(clips)]
+        scene_entries, covered = [], 0.0
+        for name, clip_duration in clips:
+            if covered >= required_coverage:
+                break
             scene_entries.append(f"file '{name}'")
             covered += clip_duration
-            index += 1
         scene_list = WORK / f"scene_{scene_no:02}.txt"
         scene_list.write_text("\n".join(scene_entries), encoding="utf-8")
         scene_video = f"scene_{scene_no:02}.mp4"
