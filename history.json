@@ -2339,6 +2339,23 @@
       "platforms": {},
       "failed_stage": "scene planning",
       "error": "Scene planning could not complete safely: Gemini API request failed after bounded retries; inspect redacted workflow diagnostics."
+    },
+    {
+      "time": "2026-11-30T07:57:26Z",
+      "github_run_id": "46377585424",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Climate change, extreme weather and food security",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene planning could not complete safely: Gemini API request failed after bounded retries; inspect redacted workflow diagnostics.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 3,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
