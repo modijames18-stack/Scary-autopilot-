@@ -2418,6 +2418,41 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-11-30T22:21:02Z",
+      "github_run_id": "46526071154",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Internet infrastructure and global connectivity",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Undersea Wires: The Hidden Vulnerability of Global Connectivity",
+      "source_count": 3,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 1: ['undersea submarine cable cut', 'underwater fiber optic cable damage']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens if the unseen cables powering the global internet suddenly snap?",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "undersea submarine cable cut",
+            "underwater fiber optic cable damage"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 6.45,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 1: ['undersea submarine cable cut', 'underwater fiber optic cable damage']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
