@@ -2387,6 +2387,20 @@
       "source_count": 2,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-11-30T16:23:01Z",
+      "github_run_id": "46461119321",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Global AI governance and concentration of power",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "script and evidence validation",
+      "error": "WHAT-IF section must explicitly identify its scenario as hypothetical.",
+      "review_manifest_file": "episode_review.json"
     }
   ]
 }
