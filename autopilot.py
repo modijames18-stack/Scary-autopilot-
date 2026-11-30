@@ -1460,6 +1460,9 @@ def build_video(fmt, meta, duration):
     total_words = sum(word_counts)
     visual_entries = []
     audit = []
+    # Keep the audit attached as it is built so a later scene failure preserves
+    # the successfully matched earlier scenes in the failure review manifest.
+    meta["visual_clip_audit"] = audit
     used_clip_ids = set()
     for scene_no, (scene, count) in enumerate(zip(scenes, word_counts), 1):
         scene_duration = duration * count / total_words
@@ -1473,24 +1476,60 @@ def build_video(fmt, meta, duration):
             return_audit=True,
         )
         if not clips:
-            raise RuntimeError(
+            failure = (
                 f"No unused stock footage passed the relevance check for narration scene {scene_no}: "
                 f"{scene['keywords']}. Refusing repeated or unrelated filler footage."
             )
+            audit.append({
+                "scene": scene_no,
+                "narration": str(scene.get("text", "")),
+                "matched_clip_count": 0,
+                "source_ids": [],
+                "searches": list(scene["keywords"]),
+                "clips": [],
+                "required_coverage_seconds": round(scene_duration + 0.2, 2),
+                "available_duration_seconds": 0.0,
+                "status": "failed",
+                "failure": failure,
+            })
+            raise RuntimeError(failure)
         required_coverage = scene_duration + 0.2
         available_duration = sum(clip_duration for _, clip_duration in clips)
         if available_duration + 1e-6 < required_coverage:
-            raise RuntimeError(
+            failure = (
                 f"Only {available_duration:.1f}s of unique, scene-matched footage is available "
                 f"for narration scene {scene_no} ({scene_duration:.1f}s required). "
                 "Refusing to loop or pad the scene with repeated clips."
             )
+            audit.append({
+                "scene": scene_no,
+                "narration": str(scene.get("text", "")),
+                "matched_clip_count": len(clips),
+                "source_ids": sorted({
+                    str(item.get("source_id")) for item in clip_records
+                    if isinstance(item, dict) and item.get("source_id")
+                }),
+                "searches": list(scene["keywords"]),
+                "clips": clip_records,
+                "required_coverage_seconds": round(required_coverage, 2),
+                "available_duration_seconds": round(available_duration, 2),
+                "status": "failed",
+                "failure": failure,
+            })
+            raise RuntimeError(failure)
         audit.append({
             "scene": scene_no,
+            "narration": str(scene.get("text", "")),
             "matched_clip_count": len(clips),
-            "source_ids": sorted(used_clip_ids - previously_used),
+            "source_ids": sorted({
+                str(item.get("source_id")) for item in clip_records
+                if isinstance(item, dict) and item.get("source_id")
+            }) or sorted(used_clip_ids - previously_used),
             "searches": list(scene["keywords"]),
             "clips": clip_records,
+            "required_coverage_seconds": round(required_coverage, 2),
+            "available_duration_seconds": round(available_duration, 2),
+            "status": "matched",
         })
         scene_entries, covered = [], 0.0
         for name, clip_duration in clips:
@@ -1531,8 +1570,11 @@ def build_video(fmt, meta, duration):
     return WORK / output
 
 
-def write_episode_review_manifest(meta, fmt, duration, video):
-    """Persist the exact script, evidence and scene-to-footage audit beside each MP4."""
+def write_episode_review_manifest(
+    meta, fmt, duration=None, video=None, failure=None, failed_stage=None
+):
+    """Persist a reviewable record for successful episodes and safe generation failures."""
+    meta = meta if isinstance(meta, dict) else {}
     scenes = []
     for index, scene in enumerate(meta.get("visual_scenes", []), 1):
         scenes.append({
@@ -1540,8 +1582,15 @@ def write_episode_review_manifest(meta, fmt, duration, video):
             "narration": str(scene.get("text", "")),
             "search_keywords": list(scene.get("keywords", [])),
         })
+    video_path = Path(video) if video else None
+    captions_path = WORK / "captions.srt"
     manifest = {
         "schema_version": 1,
+        "outcome": (
+            "generated" if video_path and not failure
+            else "generation_failed" if failure
+            else "review_pending"
+        ),
         "format": fmt,
         "title": str(meta.get("title", "")),
         "topic": str(meta.get("topic", "")),
@@ -1557,11 +1606,14 @@ def write_episode_review_manifest(meta, fmt, duration, video):
             for source in meta.get("sources", [])
             if isinstance(source, dict)
         ],
+        "visual_keywords": list(meta.get("visual_keywords", [])),
         "visual_scenes": scenes,
         "visual_clip_audit": list(meta.get("visual_clip_audit", [])),
-        "video_file": Path(video).name,
-        "captions_file": "captions.srt",
-        "duration_seconds": round(float(duration), 2),
+        "video_file": video_path.name if video_path else None,
+        "captions_file": "captions.srt" if captions_path.is_file() else None,
+        "duration_seconds": round(float(duration), 2) if duration is not None else None,
+        "failed_stage": str(failed_stage) if failed_stage else None,
+        "failure": str(failure)[:900] if failure else None,
     }
     path = WORK / "episode_review.json"
     path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -2002,6 +2054,9 @@ def main():
     hist.setdefault("runs", []).append(run_record)
     save_history(hist)
 
+    meta = None
+    duration = None
+    video = None
     stage = "audience research"
     try:
         try:
@@ -2046,6 +2101,28 @@ def main():
             "failed_stage": stage,
             "error": str(exc)[:900],
         })
+        # Preserve the script, sources, captions and partial scene audit even when
+        # footage coverage or a later rendering step fails. This artifact is diagnostic,
+        # not a generated video and is never eligible for publishing.
+        try:
+            review_manifest = write_episode_review_manifest(
+                meta or {"topic": topic},
+                fmt,
+                duration,
+                video,
+                failure=str(exc)[:900],
+                failed_stage=stage,
+            )
+            run_record["review_manifest_file"] = review_manifest.name
+            captions_path = WORK / "captions.srt"
+            if captions_path.is_file():
+                run_record["captions_file"] = captions_path.name
+            if isinstance(meta, dict):
+                run_record["source_count"] = len(meta.get("sources", []))
+                run_record["visual_scene_count"] = len(meta.get("visual_scenes", []))
+                run_record["visual_clip_audit"] = list(meta.get("visual_clip_audit", []))
+        except Exception as manifest_error:
+            print("Failure review manifest could not be written:", type(manifest_error).__name__)
         save_history(hist)
         notify(f"❌ Video creation failed ({fmt}) at {stage}:\n{traceback.format_exc()[-1500:]}")
         if is_report_slot():
