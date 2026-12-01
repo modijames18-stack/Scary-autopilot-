@@ -2453,6 +2453,68 @@
           "failure": "No unused stock footage passed the relevance check for narration scene 1: ['undersea submarine cable cut', 'underwater fiber optic cable damage']. Refusing repeated or unrelated filler footage."
         }
       ]
+    },
+    {
+      "time": "2026-12-01T02:14:28Z",
+      "github_run_id": "46559415052",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Red or discolored rivers and harmful algal blooms",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Crimson Waters: Investigating Freshwater Discoloration and Algal Blooms",
+      "source_count": 3,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 2: ['harmful algal bloom water', 'cyanobacteria red tide lake']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "Have you ever wondered why a river might suddenly turn bright red?",
+          "matched_clip_count": 1,
+          "source_ids": [
+            "px314"
+          ],
+          "searches": [
+            "red discolored river water",
+            "red river algal bloom aerial"
+          ],
+          "clips": [
+            {
+              "source_id": "px314",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "red discolored river water",
+                "red river algal bloom aerial"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 6.01,
+          "available_duration_seconds": 7.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: According to NOAA, water can appear discolored for several reasons, and while some harmful algal blooms produce red or brown tints, not all blooms are red or harmful.",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "harmful algal bloom water",
+            "cyanobacteria red tide lake"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 14.23,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 2: ['harmful algal bloom water', 'cyanobacteria red tide lake']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
