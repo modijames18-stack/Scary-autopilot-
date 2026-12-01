@@ -2515,6 +2515,79 @@
           "failure": "No unused stock footage passed the relevance check for narration scene 2: ['harmful algal bloom water', 'cyanobacteria red tide lake']. Refusing repeated or unrelated filler footage."
         }
       ]
+    },
+    {
+      "time": "2026-12-01T05:22:40Z",
+      "github_run_id": "46582372655",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Water scarcity and drying rivers",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Vanishing Currents: The Global Threat to Our River Basins",
+      "source_count": 3,
+      "visual_scene_count": 6,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 2: ['aquifer groundwater pumping well', 'agricultural irrigation crop field river']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when the world's most critical rivers stop reaching the sea?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px24515",
+            "px330898"
+          ],
+          "searches": [
+            "river dry delta aerial view",
+            "river flow low water level dam"
+          ],
+          "clips": [
+            {
+              "source_id": "px24515",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "river dry delta aerial view",
+                "river flow low water level dam"
+              ]
+            },
+            {
+              "source_id": "px330898",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "river dry delta aerial view",
+                "river flow low water level dam"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 6.41,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: UN-Water reports that water scarcity directly connects public health, food production, and ecosystems, with severe stress already measured across major river basins and aquifers due to agricultural overuse, pollution, and shifting climates.",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "aquifer groundwater pumping well",
+            "agricultural irrigation crop field river"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 17.28,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 2: ['aquifer groundwater pumping well', 'agricultural irrigation crop field river']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
