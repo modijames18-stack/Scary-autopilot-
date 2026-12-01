@@ -1326,13 +1326,17 @@ def find_candidates(keywords, fmt, W, topic=None, scene_text=None):
                         found.append((f"px{hit['id']}", pick["url"], float(hit.get("duration", 7))))
             except Exception as exc:
                 print("Pixabay footage search failed:", kw, type(exc).__name__)
-        if not found and pex:
+        # Search both providers even when Pixabay has some matches: one short clip
+        # may not cover the full narration scene, while Pexels can add unique relevant
+        # footage. The metadata relevance check below remains mandatory for both.
+        if pex:
             try:
-                orient = "portrait" if fmt == "short" else "landscape"
+                # The renderer crops sources to the target aspect ratio, so restricting
+                # Shorts to portrait search results needlessly excludes useful footage.
                 r = requests.get(
                     "https://api.pexels.com/videos/search",
                     headers={"Authorization": pex},
-                    params={"query": kw, "orientation": orient, "per_page": 8},
+                    params={"query": kw, "per_page": 8},
                     timeout=30,
                 )
                 r.raise_for_status()
