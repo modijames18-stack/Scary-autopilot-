@@ -2670,6 +2670,41 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-01T22:57:04Z",
+      "github_run_id": "46764882728",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Air pollution and health",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Breathing the Invisible Risk: Air Pollution and Human Health",
+      "source_count": 3,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 1: ['pedestrian wearing mask city street smog', 'urban air haze pedestrian health']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What if the very air keeping you alive is quietly threatening your long-term health?",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "pedestrian wearing mask city street smog",
+            "urban air haze pedestrian health"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 7.52,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 1: ['pedestrian wearing mask city street smog', 'urban air haze pedestrian health']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
