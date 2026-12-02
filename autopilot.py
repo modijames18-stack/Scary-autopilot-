@@ -1301,11 +1301,110 @@ def stock_tags_match(tags, keyword, topic, scene_text=None):
     return True
 
 
-def find_candidates(keywords, fmt, W, topic=None, scene_text=None):
+
+def stock_search_queries(keywords, topic=None, scene_text=None, max_fallbacks=3):
+    """Add narrow narration-derived searches while preserving concrete scene anchors."""
+    queries = []
+    for keyword in keywords[:8]:
+        value = str(keyword).strip()
+        if value and value not in queries:
+            queries.append(value)
+
+    if not topic or not scene_text or max_fallbacks <= 0:
+        return queries
+
+    topic_anchors = visual_tokens(" ".join(TOPIC_VISUAL_ANCHORS.get(topic, set())))
+    scene_terms = (
+        visual_tokens(scene_text)
+        - VISUAL_STOPWORDS
+        - GENERIC_VISUAL_TERMS
+        - VISUAL_ABSTRACT_TERMS
+    )
+    scene_anchors = sorted(scene_terms & topic_anchors)
+    keyword_terms = set().union(*(visual_tokens(value) for value in queries)) if queries else set()
+    broad_scene_terms = {
+        "infrastructure", "system", "systems", "management", "condition",
+        "conditions", "severity", "basin", "basins", "community", "communities",
+        "environment", "environmental", "protection",
+    }
+    specific_terms = scene_terms - topic_anchors - broad_scene_terms
+    specific_terms &= keyword_terms
+    ordered_specific = []
+    for token in re.findall(r"[a-z0-9]+", str(scene_text).lower()):
+        for normalized in visual_tokens(token):
+            if normalized in specific_terms and normalized not in ordered_specific:
+                ordered_specific.append(normalized)
+
+    preferred = {
+        "Red or discolored rivers and harmful algal blooms": (
+            "bloom", "lake", "river", "water", "runoff", "sampling",
+            "testing", "cyanobacteria", "microscope", "nutrient", "redtide",
+        ),
+    }.get(topic, ())
+    added = 0
+    for scene_anchor in scene_anchors:
+        complements = []
+        # Prefer companion anchors from the AI's own query that contains this scene anchor.
+        for keyword in queries:
+            keyword_terms = visual_tokens(keyword)
+            if scene_anchor not in keyword_terms:
+                continue
+            for token in re.findall(r"[a-z0-9]+", keyword.lower()):
+                for normalized in visual_tokens(token):
+                    if (
+                        normalized in topic_anchors
+                        and normalized != scene_anchor
+                        and normalized not in complements
+                    ):
+                        complements.append(normalized)
+        for term in preferred:
+            if term in topic_anchors and term != scene_anchor and term not in complements:
+                complements.append(term)
+        for term in sorted(topic_anchors - {scene_anchor}):
+            if term not in complements:
+                complements.append(term)
+
+        for complement in complements:
+            for specific in (ordered_specific or [None]):
+                parts = [specific, scene_anchor, complement] if specific else [scene_anchor, complement]
+                query = " ".join(parts)
+                if query in queries:
+                    continue
+                queries.append(query)
+                added += 1
+                if added >= max_fallbacks:
+                    return queries
+    return queries
+
+
+def find_candidates(keywords, fmt, W, topic=None, scene_text=None, required_duration=None):
     """Search stock footage, rejecting results whose returned metadata is not topic-specific."""
     per_kw = []
     pix, pex = env("PIXABAY_API_KEY"), env("PEXELS_API_KEY")
-    for kw in keywords[:8]:
+    search_terms = stock_search_queries(keywords, topic=topic, scene_text=scene_text)
+    original_terms = list(dict.fromkeys(
+        str(value).strip() for value in keywords[:8] if str(value).strip()
+    ))
+    fallback_terms = [value for value in search_terms if value not in original_terms]
+    for search_index, kw in enumerate(search_terms):
+        if search_index == len(original_terms) and fallback_terms:
+            unique = {}
+            for items in per_kw:
+                for item_id, _url, item_duration in items:
+                    unique.setdefault(item_id, item_duration)
+            covered = sum(unique.values())
+            enough = (
+                bool(unique) and (
+                    required_duration is None or covered >= float(required_duration)
+                )
+            )
+            if enough:
+                break
+            print(
+                "Original scene-matched stock search coverage is insufficient "
+                f"({covered:.1f}s); trying narration-derived variants:",
+                fallback_terms,
+            )
         found = []
         rejected = 0
         if pix:
@@ -1408,7 +1507,10 @@ def fetch_clips(
 ):
     """Fetch unique scene-matched clips and optionally return source-level audit metadata."""
     max_clips = 12 if fmt == "short" else 36
-    order = find_candidates(keywords, fmt, W, topic=topic, scene_text=scene_text)
+    search_queries = stock_search_queries(keywords, topic=topic, scene_text=scene_text)
+    order = find_candidates(
+        keywords, fmt, W, topic=topic, scene_text=scene_text, required_duration=need
+    )
     clips, clip_audit, seen, total = [], [], set(), 0.0
     used_ids = used_ids if used_ids is not None else set()
     for vid_id, link, vdur in order:
@@ -1444,6 +1546,7 @@ def fetch_clips(
                 "file": seg.name,
                 "duration_seconds": round(duration, 2),
                 "search_keywords": list(keywords),
+                "search_query_plan": list(search_queries),
             })
             total += duration
             # Exclude this provider clip from every later narration scene.
@@ -1490,6 +1593,9 @@ def build_video(fmt, meta, duration):
                 "matched_clip_count": 0,
                 "source_ids": [],
                 "searches": list(scene["keywords"]),
+                "expanded_search_query_plan": stock_search_queries(
+                    scene["keywords"], topic=meta.get("topic"), scene_text=scene["text"]
+                ),
                 "clips": [],
                 "required_coverage_seconds": round(scene_duration + 0.2, 2),
                 "available_duration_seconds": 0.0,
