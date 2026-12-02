@@ -283,9 +283,9 @@ class VisualPlanTests(unittest.TestCase):
                 "more frequent algal strains."
             ),
         )
-        self.assertIn("algae bloom", queries)
-        self.assertIn("algae cyanobacteria", queries)
-        self.assertIn("algae lake", queries)
+        self.assertIn("freshwater algae bloom", queries)
+        self.assertIn("freshwater algae river", queries)
+        self.assertIn("freshwater algae lake", queries)
         self.assertLessEqual(len(queries), 6)
 
     def test_pixabay_uses_scene_anchor_fallback_when_original_queries_miss(self):
@@ -296,7 +296,7 @@ class VisualPlanTests(unittest.TestCase):
             calls.append(query)
             response = Mock()
             response.raise_for_status.return_value = None
-            if query == "algae bloom":
+            if query == "freshwater algae bloom":
                 response.json.return_value = {
                     "hits": [{
                         "id": 44,
@@ -329,6 +329,7 @@ class VisualPlanTests(unittest.TestCase):
                         "FORECAST: As temperatures rise, freshwater systems may "
                         "experience more frequent algal strains."
                     ),
+                    required_duration=12,
                 )
         self.assertIn("algae bloom", calls)
         self.assertEqual(
