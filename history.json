@@ -2722,6 +2722,136 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-02T05:27:18Z",
+      "github_run_id": "46817151187",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Red or discolored rivers and harmful algal blooms",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Unlocking the Mystery of Discolored Rivers",
+      "source_count": 3,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 3: ['water testing in freshwater lake', 'algae bloom in river ecosystem', 'microscope testing of water sample']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "Have you ever looked at a rushing river and noticed it turning an unusual shade of crimson or green?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px271161",
+            "px358693"
+          ],
+          "searches": [
+            "red-discolored river water and algae bloom",
+            "river water sampling equipment",
+            "water testing in river ecosystem"
+          ],
+          "clips": [
+            {
+              "source_id": "px358693",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "red-discolored river water and algae bloom",
+                "river water sampling equipment",
+                "water testing in river ecosystem"
+              ]
+            },
+            {
+              "source_id": "px271161",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "red-discolored river water and algae bloom",
+                "river water sampling equipment",
+                "water testing in river ecosystem"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 9.46,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: According to the US EPA and NOAA, water can appear discolored due to harmful algal blooms driven by nutrient runoff, warm temperatures, and stagnant conditions, though not all blooms are red or toxic.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px163869",
+            "px186405",
+            "px244839"
+          ],
+          "searches": [
+            "algal bloom in lake water",
+            "nutrient runoff in river water",
+            "water sampling near algal bloom"
+          ],
+          "clips": [
+            {
+              "source_id": "px244839",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "algal bloom in lake water",
+                "nutrient runoff in river water",
+                "water sampling near algal bloom"
+              ]
+            },
+            {
+              "source_id": "px186405",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "algal bloom in lake water",
+                "nutrient runoff in river water",
+                "water sampling near algal bloom"
+              ]
+            },
+            {
+              "source_id": "px163869",
+              "provider": "pixabay",
+              "file": "scene_02_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "algal bloom in lake water",
+                "nutrient runoff in river water",
+                "water sampling near algal bloom"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 16.76,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "FORECAST: As temperatures rise, freshwater systems may experience more frequent algal strains, though the exact severity depends heavily on local watershed management.",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "water testing in freshwater lake",
+            "algae bloom in river ecosystem",
+            "microscope testing of water sample"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 10.92,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 3: ['water testing in freshwater lake', 'algae bloom in river ecosystem', 'microscope testing of water sample']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
