@@ -2852,6 +2852,20 @@
           "failure": "No unused stock footage passed the relevance check for narration scene 3: ['water testing in freshwater lake', 'algae bloom in river ecosystem', 'microscope testing of water sample']. Refusing repeated or unrelated filler footage."
         }
       ]
+    },
+    {
+      "time": "2026-12-02T08:49:33Z",
+      "github_run_id": "46844755291",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Water scarcity and drying rivers",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "script and evidence validation",
+      "error": "FACT section must explicitly attribute a documented claim to an institution from the matching evidence catalogue.",
+      "review_manifest_file": "episode_review.json"
     }
   ]
 }
