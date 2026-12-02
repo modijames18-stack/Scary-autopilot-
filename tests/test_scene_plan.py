@@ -269,6 +269,73 @@ class VisualPlanTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "fictional or horror footage"):
                 autopilot.make_visual_plan(water_narration(), topic=WATER_TOPIC, fmt="short")
 
+    def test_scene_anchor_search_queries_add_narrow_topic_fallbacks(self):
+        topic = "Red or discolored rivers and harmful algal blooms"
+        queries = autopilot.stock_search_queries(
+            [
+                "water testing in freshwater lake",
+                "algae bloom in river ecosystem",
+                "microscope testing of water sample",
+            ],
+            topic=topic,
+            scene_text=(
+                "FORECAST: As temperatures rise, freshwater systems may experience "
+                "more frequent algal strains."
+            ),
+        )
+        self.assertIn("algae bloom", queries)
+        self.assertIn("algae cyanobacteria", queries)
+        self.assertIn("algae lake", queries)
+        self.assertLessEqual(len(queries), 6)
+
+    def test_pixabay_uses_scene_anchor_fallback_when_original_queries_miss(self):
+        calls = []
+
+        def fake_get(url, *args, **kwargs):
+            query = kwargs.get("params", {}).get("q", "")
+            calls.append(query)
+            response = Mock()
+            response.raise_for_status.return_value = None
+            if query == "algae bloom":
+                response.json.return_value = {
+                    "hits": [{
+                        "id": 44,
+                        "tags": "freshwater algae bloom",
+                        "duration": 7,
+                        "videos": {"large": {"url": "https://cdn.example/algae-bloom.mp4"}},
+                    }]
+                }
+            else:
+                response.json.return_value = {"hits": []}
+            return response
+
+        topic = "Red or discolored rivers and harmful algal blooms"
+        with patch.dict(
+            "os.environ",
+            {"PIXABAY_API_KEY": "test-key", "PEXELS_API_KEY": ""},
+            clear=True,
+        ):
+            with patch("autopilot.requests.get", side_effect=fake_get):
+                candidates = autopilot.find_candidates(
+                    [
+                        "water testing in freshwater lake",
+                        "algae bloom in river ecosystem",
+                        "microscope testing of water sample",
+                    ],
+                    "short",
+                    720,
+                    topic=topic,
+                    scene_text=(
+                        "FORECAST: As temperatures rise, freshwater systems may "
+                        "experience more frequent algal strains."
+                    ),
+                )
+        self.assertIn("algae bloom", calls)
+        self.assertEqual(
+            candidates,
+            [("px44", "https://cdn.example/algae-bloom.mp4", 7.0)],
+        )
+
     def test_pixabay_tags_reject_cable_car_and_accept_undersea_cable(self):
         self.assertFalse(
             autopilot.stock_tags_match(
