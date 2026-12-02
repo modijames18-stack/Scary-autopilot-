@@ -331,7 +331,7 @@ class VisualPlanTests(unittest.TestCase):
                     ),
                     required_duration=12,
                 )
-        self.assertIn("algae bloom", calls)
+        self.assertIn("freshwater algae bloom", calls)
         self.assertEqual(
             candidates,
             [("px44", "https://cdn.example/algae-bloom.mp4", 7.0)],
