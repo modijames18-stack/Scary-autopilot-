@@ -1301,11 +1301,48 @@ def stock_tags_match(tags, keyword, topic, scene_text=None):
     return True
 
 
+def stock_search_queries(keywords, topic=None, scene_text=None, max_fallbacks=3):
+    """Add a few narration-derived topic-anchor searches without relaxing metadata checks."""
+    queries = []
+    for keyword in keywords[:8]:
+        value = str(keyword).strip()
+        if value and value not in queries:
+            queries.append(value)
+
+    if not topic or not scene_text or max_fallbacks <= 0:
+        return queries
+
+    topic_anchors = visual_tokens(" ".join(TOPIC_VISUAL_ANCHORS.get(topic, set())))
+    scene_terms = (
+        visual_tokens(scene_text)
+        - VISUAL_STOPWORDS
+        - GENERIC_VISUAL_TERMS
+        - VISUAL_ABSTRACT_TERMS
+    )
+    scene_anchors = sorted(scene_terms & topic_anchors)
+    added = 0
+    for scene_anchor in scene_anchors:
+        for complement in sorted(topic_anchors - {scene_anchor}):
+            query = f"{scene_anchor} {complement}"
+            if query in queries:
+                continue
+            queries.append(query)
+            added += 1
+            if added >= max_fallbacks:
+                return queries
+    return queries
+
+
 def find_candidates(keywords, fmt, W, topic=None, scene_text=None):
     """Search stock footage, rejecting results whose returned metadata is not topic-specific."""
     per_kw = []
     pix, pex = env("PIXABAY_API_KEY"), env("PEXELS_API_KEY")
-    for kw in keywords[:8]:
+    search_terms = stock_search_queries(keywords, topic=topic, scene_text=scene_text)
+    original_terms = [str(value).strip() for value in keywords[:8] if str(value).strip()]
+    fallback_terms = [value for value in search_terms if value not in original_terms]
+    if fallback_terms:
+        print("Added narration-derived stock search variants:", fallback_terms)
+    for kw in search_terms:
         found = []
         rejected = 0
         if pix:
@@ -1408,6 +1445,7 @@ def fetch_clips(
 ):
     """Fetch unique scene-matched clips and optionally return source-level audit metadata."""
     max_clips = 12 if fmt == "short" else 36
+    search_queries = stock_search_queries(keywords, topic=topic, scene_text=scene_text)
     order = find_candidates(keywords, fmt, W, topic=topic, scene_text=scene_text)
     clips, clip_audit, seen, total = [], [], set(), 0.0
     used_ids = used_ids if used_ids is not None else set()
@@ -1444,6 +1482,7 @@ def fetch_clips(
                 "file": seg.name,
                 "duration_seconds": round(duration, 2),
                 "search_keywords": list(keywords),
+                "search_queries": list(search_queries),
             })
             total += duration
             # Exclude this provider clip from every later narration scene.
@@ -1490,6 +1529,9 @@ def build_video(fmt, meta, duration):
                 "matched_clip_count": 0,
                 "source_ids": [],
                 "searches": list(scene["keywords"]),
+                "expanded_searches": stock_search_queries(
+                    scene["keywords"], topic=meta.get("topic"), scene_text=scene["text"]
+                ),
                 "clips": [],
                 "required_coverage_seconds": round(scene_duration + 0.2, 2),
                 "available_duration_seconds": 0.0,
