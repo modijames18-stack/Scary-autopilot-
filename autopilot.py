@@ -1382,7 +1382,9 @@ def find_candidates(keywords, fmt, W, topic=None, scene_text=None, required_dura
     per_kw = []
     pix, pex = env("PIXABAY_API_KEY"), env("PEXELS_API_KEY")
     search_terms = stock_search_queries(keywords, topic=topic, scene_text=scene_text)
-    original_terms = [str(value).strip() for value in keywords[:8] if str(value).strip()]
+    original_terms = list(dict.fromkeys(
+        str(value).strip() for value in keywords[:8] if str(value).strip()
+    ))
     fallback_terms = [value for value in search_terms if value not in original_terms]
     for search_index, kw in enumerate(search_terms):
         if search_index == len(original_terms) and fallback_terms:
