@@ -2866,6 +2866,23 @@
       "failed_stage": "script and evidence validation",
       "error": "FACT section must explicitly attribute a documented claim to an institution from the matching evidence catalogue.",
       "review_manifest_file": "episode_review.json"
+    },
+    {
+      "time": "2026-12-02T11:32:35Z",
+      "github_run_id": "46872070377",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "AI and jobs",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene planning could not complete safely: Gemini API request failed after bounded retries; inspect redacted workflow diagnostics.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 2,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
