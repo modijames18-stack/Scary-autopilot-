@@ -2976,6 +2976,198 @@
       "failed_stage": "script and evidence validation",
       "error": "WHAT-IF section must explicitly identify its scenario as hypothetical.",
       "review_manifest_file": "episode_review.json"
+    },
+    {
+      "time": "2026-12-03T08:57:09Z",
+      "github_run_id": "47071095449",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Red or discolored rivers and harmful algal blooms",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "When Freshwater Turns: The Science of Discolored Rivers",
+      "source_count": 3,
+      "visual_scene_count": 6,
+      "failed_stage": "scene footage and rendering",
+      "error": "Only 7.0s of unique, scene-matched footage is available for narration scene 3 (13.7s required). Refusing to loop or pad the scene with repeated clips.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What causes a freshwater river to shift into startling shades of red, green, or brown?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px271161",
+            "px358693"
+          ],
+          "searches": [
+            "red-discolored river water",
+            "algal bloom in river",
+            "river water sampling"
+          ],
+          "clips": [
+            {
+              "source_id": "px358693",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "red-discolored river water",
+                "algal bloom in river",
+                "river water sampling"
+              ],
+              "search_query_plan": [
+                "red-discolored river water",
+                "algal bloom in river",
+                "river water sampling",
+                "red river water",
+                "red river algae",
+                "red river bloom"
+              ]
+            },
+            {
+              "source_id": "px271161",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "red-discolored river water",
+                "algal bloom in river",
+                "river water sampling"
+              ],
+              "search_query_plan": [
+                "red-discolored river water",
+                "algal bloom in river",
+                "river water sampling",
+                "red river water",
+                "red river algae",
+                "red river bloom"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 7.3,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: According to NOAA, water can appear discolored for several reasons, and while some harmful algal blooms produce red or brown tints, not all blooms are red and not all algal blooms are toxic.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px186405",
+            "px218113",
+            "px244839"
+          ],
+          "searches": [
+            "algal bloom microscope testing",
+            "lake water testing equipment",
+            "cyanobacteria bloom water"
+          ],
+          "clips": [
+            {
+              "source_id": "px244839",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "algal bloom microscope testing",
+                "lake water testing equipment",
+                "cyanobacteria bloom water"
+              ],
+              "search_query_plan": [
+                "algal bloom microscope testing",
+                "lake water testing equipment",
+                "cyanobacteria bloom water",
+                "algae bloom",
+                "algae microscope",
+                "algae testing"
+              ]
+            },
+            {
+              "source_id": "px218113",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "algal bloom microscope testing",
+                "lake water testing equipment",
+                "cyanobacteria bloom water"
+              ],
+              "search_query_plan": [
+                "algal bloom microscope testing",
+                "lake water testing equipment",
+                "cyanobacteria bloom water",
+                "algae bloom",
+                "algae microscope",
+                "algae testing"
+              ]
+            },
+            {
+              "source_id": "px186405",
+              "provider": "pixabay",
+              "file": "scene_02_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "algal bloom microscope testing",
+                "lake water testing equipment",
+                "cyanobacteria bloom water"
+              ],
+              "search_query_plan": [
+                "algal bloom microscope testing",
+                "lake water testing equipment",
+                "cyanobacteria bloom water",
+                "algae bloom",
+                "algae microscope",
+                "algae testing"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 16.29,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "FORECAST: As temperatures rise and nutrient runoff continues, freshwater systems may experience more frequent algal blooms under certain conditions, though local testing is always required to determine exact causes.",
+          "matched_clip_count": 1,
+          "source_ids": [
+            "px2780"
+          ],
+          "searches": [
+            "nutrient runoff river water",
+            "lake water sampling equipment",
+            "algal bloom testing"
+          ],
+          "clips": [
+            {
+              "source_id": "px2780",
+              "provider": "pixabay",
+              "file": "scene_03_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "nutrient runoff river water",
+                "lake water sampling equipment",
+                "algal bloom testing"
+              ],
+              "search_query_plan": [
+                "nutrient runoff river water",
+                "lake water sampling equipment",
+                "algal bloom testing",
+                "algae bloom",
+                "algae testing",
+                "algae lake"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 13.93,
+          "available_duration_seconds": 7.0,
+          "status": "failed",
+          "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 3 (13.7s required). Refusing to loop or pad the scene with repeated clips."
+        }
+      ]
     }
   ]
 }
