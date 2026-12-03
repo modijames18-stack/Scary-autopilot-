@@ -3168,6 +3168,198 @@
           "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 3 (13.7s required). Refusing to loop or pad the scene with repeated clips."
         }
       ]
+    },
+    {
+      "time": "2026-12-03T11:42:09Z",
+      "github_run_id": "47098361629",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Water scarcity and drying rivers",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "When the Taps Go Dry: The Global Water Crisis",
+      "source_count": 3,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "Only 7.0s of unique, scene-matched footage is available for narration scene 3 (13.8s required). Refusing to loop or pad the scene with repeated clips.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when major river basins and aquifers face severe stress from overuse and climate pressures?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px358693",
+            "px95105"
+          ],
+          "searches": [
+            "river basin dry soil",
+            "aquifer well pumping equipment",
+            "river water monitoring sensor"
+          ],
+          "clips": [
+            {
+              "source_id": "px95105",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "river basin dry soil",
+                "aquifer well pumping equipment",
+                "river water monitoring sensor"
+              ],
+              "search_query_plan": [
+                "river basin dry soil",
+                "aquifer well pumping equipment",
+                "river water monitoring sensor",
+                "aquifer well",
+                "aquifer canal",
+                "aquifer crop"
+              ]
+            },
+            {
+              "source_id": "px358693",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "river basin dry soil",
+                "aquifer well pumping equipment",
+                "river water monitoring sensor"
+              ],
+              "search_query_plan": [
+                "river basin dry soil",
+                "aquifer well pumping equipment",
+                "river water monitoring sensor",
+                "aquifer well",
+                "aquifer canal",
+                "aquifer crop"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 8.36,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: According to UN-Water reports, water scarcity already affects health, food security, and ecosystems across multiple vulnerable regions, with unequal access to safely managed drinking water highlighted in recent global assessments.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px217551",
+            "px244008",
+            "px286029"
+          ],
+          "searches": [
+            "water sampling in wetland ecosystem",
+            "crop drought damage in dry field",
+            "water canal infrastructure"
+          ],
+          "clips": [
+            {
+              "source_id": "px217551",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "water sampling in wetland ecosystem",
+                "crop drought damage in dry field",
+                "water canal infrastructure"
+              ],
+              "search_query_plan": [
+                "water sampling in wetland ecosystem",
+                "crop drought damage in dry field",
+                "water canal infrastructure",
+                "water sampling",
+                "water wetland",
+                "water canal"
+              ]
+            },
+            {
+              "source_id": "px286029",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "water sampling in wetland ecosystem",
+                "crop drought damage in dry field",
+                "water canal infrastructure"
+              ],
+              "search_query_plan": [
+                "water sampling in wetland ecosystem",
+                "crop drought damage in dry field",
+                "water canal infrastructure",
+                "water sampling",
+                "water wetland",
+                "water canal"
+              ]
+            },
+            {
+              "source_id": "px244008",
+              "provider": "pixabay",
+              "file": "scene_02_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "water sampling in wetland ecosystem",
+                "crop drought damage in dry field",
+                "water canal infrastructure"
+              ],
+              "search_query_plan": [
+                "water sampling in wetland ecosystem",
+                "crop drought damage in dry field",
+                "water canal infrastructure",
+                "water sampling",
+                "water wetland",
+                "water canal"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 16.01,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "FORECAST: Under continued extraction and climate variability, water stress may intensify significantly in several basins, though conditions vary greatly by region and are not uniformly catastrophic everywhere.",
+          "matched_clip_count": 1,
+          "source_ids": [
+            "px137929"
+          ],
+          "searches": [
+            "dry river bed drought",
+            "groundwater extraction well pump",
+            "reservoir water level drop"
+          ],
+          "clips": [
+            {
+              "source_id": "px137929",
+              "provider": "pixabay",
+              "file": "scene_03_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "dry river bed drought",
+                "groundwater extraction well pump",
+                "reservoir water level drop"
+              ],
+              "search_query_plan": [
+                "dry river bed drought",
+                "groundwater extraction well pump",
+                "reservoir water level drop",
+                "extraction water reservoir",
+                "extraction water aquifer",
+                "extraction water canal"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 13.97,
+          "available_duration_seconds": 7.0,
+          "status": "failed",
+          "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 3 (13.8s required). Refusing to loop or pad the scene with repeated clips."
+        }
+      ]
     }
   ]
 }
