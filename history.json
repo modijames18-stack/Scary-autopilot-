@@ -3726,6 +3726,23 @@
           "failure": "Only 14.0s of unique, scene-matched footage is available for narration scene 3 (13.8s required). Refusing to loop or pad the scene with repeated clips."
         }
       ]
+    },
+    {
+      "time": "2026-12-04T16:21:31Z",
+      "github_run_id": "47374901831",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "AI and jobs",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene planning could not complete safely: Gemini API request failed after bounded retries; inspect redacted workflow diagnostics.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 2,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
