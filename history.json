@@ -3439,6 +3439,64 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-04T04:37:33Z",
+      "github_run_id": "47267857582",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Air pollution and health",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "The Invisible Hazard: Air Pollution and Public Health",
+      "source_count": 3,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "Only 7.0s of unique, scene-matched footage is available for narration scene 1 (10.4s required). Refusing to loop or pad the scene with repeated clips.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What if the very air we breathe every day slowly reshapes our long-term health without us ever noticing the immediate damage?",
+          "matched_clip_count": 1,
+          "source_ids": [
+            "px263552"
+          ],
+          "searches": [
+            "pedestrian wearing mask in smoggy city street",
+            "haze over urban commuter traffic",
+            "air quality monitor showing pollution levels"
+          ],
+          "clips": [
+            {
+              "source_id": "px263552",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "pedestrian wearing mask in smoggy city street",
+                "haze over urban commuter traffic",
+                "air quality monitor showing pollution levels"
+              ],
+              "search_query_plan": [
+                "pedestrian wearing mask in smoggy city street",
+                "haze over urban commuter traffic",
+                "air quality monitor showing pollution levels",
+                "air monitor",
+                "air pollution",
+                "air airquality"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 10.65,
+          "available_duration_seconds": 7.0,
+          "status": "failed",
+          "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 1 (10.4s required). Refusing to loop or pad the scene with repeated clips."
+        }
+      ]
     }
   ]
 }
