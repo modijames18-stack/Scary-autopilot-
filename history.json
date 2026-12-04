@@ -3760,6 +3760,23 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-04T22:09:05Z",
+      "github_run_id": "47435328775",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Power-grid resilience and worldwide blackout scenarios",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene plan failed strict validation after one targeted repair: AI footage plan contains an invalid scene object.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 3,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
