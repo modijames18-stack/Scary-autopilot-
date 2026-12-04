@@ -3525,6 +3525,207 @@
       "failed_stage": "script and evidence validation",
       "error": "WHAT-IF section must explicitly identify its scenario as hypothetical.",
       "review_manifest_file": "episode_review.json"
+    },
+    {
+      "time": "2026-12-04T13:40:14Z",
+      "github_run_id": "47345878450",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Water scarcity and drying rivers",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Drying Basins: The Looming Threat of Global Water Stress",
+      "source_count": 3,
+      "visual_scene_count": 6,
+      "failed_stage": "scene footage and rendering",
+      "error": "Only 14.0s of unique, scene-matched footage is available for narration scene 3 (13.8s required). Refusing to loop or pad the scene with repeated clips.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when the major river basins supporting millions of lives simply run dry?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px118526",
+            "px89835"
+          ],
+          "searches": [
+            "dry river basin drought cracked earth",
+            "parched riverbed dry water reservoir"
+          ],
+          "clips": [
+            {
+              "source_id": "px89835",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "dry river basin drought cracked earth",
+                "parched riverbed dry water reservoir"
+              ],
+              "search_query_plan": [
+                "dry river basin drought cracked earth",
+                "parched riverbed dry water reservoir",
+                "dry river",
+                "dry drought",
+                "dry water"
+              ]
+            },
+            {
+              "source_id": "px118526",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "dry river basin drought cracked earth",
+                "parched riverbed dry water reservoir"
+              ],
+              "search_query_plan": [
+                "dry river basin drought cracked earth",
+                "parched riverbed dry water reservoir",
+                "dry river",
+                "dry drought",
+                "dry water"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 7.11,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: A 2026 UN University report describes severe stress in critical river basins and aquifers driven by overuse, pollution, and climate pressures, while UN-Water reports that global water scarcity deeply impacts health, food security, and regional resilience.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px240320",
+            "px271161",
+            "px358693"
+          ],
+          "searches": [
+            "water sampling scientist monitoring river basin",
+            "groundwater well dry aquifer testing",
+            "polluted river water monitor sampling"
+          ],
+          "clips": [
+            {
+              "source_id": "px358693",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "water sampling scientist monitoring river basin",
+                "groundwater well dry aquifer testing",
+                "polluted river water monitor sampling"
+              ],
+              "search_query_plan": [
+                "water sampling scientist monitoring river basin",
+                "groundwater well dry aquifer testing",
+                "polluted river water monitor sampling",
+                "aquifer groundwater",
+                "aquifer well",
+                "aquifer dry"
+              ]
+            },
+            {
+              "source_id": "px271161",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "water sampling scientist monitoring river basin",
+                "groundwater well dry aquifer testing",
+                "polluted river water monitor sampling"
+              ],
+              "search_query_plan": [
+                "water sampling scientist monitoring river basin",
+                "groundwater well dry aquifer testing",
+                "polluted river water monitor sampling",
+                "aquifer groundwater",
+                "aquifer well",
+                "aquifer dry"
+              ]
+            },
+            {
+              "source_id": "px240320",
+              "provider": "pixabay",
+              "file": "scene_02_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "water sampling scientist monitoring river basin",
+                "groundwater well dry aquifer testing",
+                "polluted river water monitor sampling"
+              ],
+              "search_query_plan": [
+                "water sampling scientist monitoring river basin",
+                "groundwater well dry aquifer testing",
+                "polluted river water monitor sampling",
+                "aquifer groundwater",
+                "aquifer well",
+                "aquifer dry"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 18.47,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "FORECAST: Under continued climate strain, agricultural yields and urban supplies could face severe localized disruptions, though the severity may vary significantly depending on local management and climate adaptation.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px282083",
+            "px282085"
+          ],
+          "searches": [
+            "farmer crop irrigation drought strain",
+            "agricultural crop dry river canal supply",
+            "urban water reservoir dam monitoring"
+          ],
+          "clips": [
+            {
+              "source_id": "px282083",
+              "provider": "pixabay",
+              "file": "scene_03_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "farmer crop irrigation drought strain",
+                "agricultural crop dry river canal supply",
+                "urban water reservoir dam monitoring"
+              ],
+              "search_query_plan": [
+                "farmer crop irrigation drought strain",
+                "agricultural crop dry river canal supply",
+                "urban water reservoir dam monitoring"
+              ]
+            },
+            {
+              "source_id": "px282085",
+              "provider": "pixabay",
+              "file": "scene_03_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "farmer crop irrigation drought strain",
+                "agricultural crop dry river canal supply",
+                "urban water reservoir dam monitoring"
+              ],
+              "search_query_plan": [
+                "farmer crop irrigation drought strain",
+                "agricultural crop dry river canal supply",
+                "urban water reservoir dam monitoring"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 14.03,
+          "available_duration_seconds": 14.0,
+          "status": "failed",
+          "failure": "Only 14.0s of unique, scene-matched footage is available for narration scene 3 (13.8s required). Refusing to loop or pad the scene with repeated clips."
+        }
+      ]
     }
   ]
 }
