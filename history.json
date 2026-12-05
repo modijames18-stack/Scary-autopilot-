@@ -3794,6 +3794,20 @@
       "source_count": 2,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-05T12:07:14Z",
+      "github_run_id": "47517849274",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Global AI governance and concentration of power",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "script and evidence validation",
+      "error": "SOLUTIONS section must name at least two concrete actions, such as conserving, repairing, monitoring, funding, regulating, training, or restoring.",
+      "review_manifest_file": "episode_review.json"
     }
   ]
 }
