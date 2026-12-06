@@ -3825,6 +3825,45 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-06T02:23:58Z",
+      "github_run_id": "47597958461",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Internet infrastructure and global connectivity",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Subsea Vulnerability: The Chokepoints of Global Connectivity",
+      "source_count": 3,
+      "visual_scene_count": 6,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 1: ['undersea optic fiber cable seabed fault', 'submarine cable tectonic floor rift']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens to our digital world if the deep sea floor suddenly snaps?",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "undersea optic fiber cable seabed fault",
+            "submarine cable tectonic floor rift"
+          ],
+          "expanded_search_query_plan": [
+            "undersea optic fiber cable seabed fault",
+            "submarine cable tectonic floor rift"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 7.28,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 1: ['undersea optic fiber cable seabed fault', 'submarine cable tectonic floor rift']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
