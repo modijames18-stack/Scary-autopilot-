@@ -3864,6 +3864,95 @@
           "failure": "No unused stock footage passed the relevance check for narration scene 1: ['undersea optic fiber cable seabed fault', 'submarine cable tectonic floor rift']. Refusing repeated or unrelated filler footage."
         }
       ]
+    },
+    {
+      "time": "2026-12-06T12:04:41Z",
+      "github_run_id": "47647126514",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Red or discolored rivers and harmful algal blooms",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Why Are Some Rivers Turning Blood Red?",
+      "source_count": 3,
+      "visual_scene_count": 8,
+      "failed_stage": "scene footage and rendering",
+      "error": "Only 7.0s of unique, scene-matched footage is available for narration scene 2 (14.6s required). Refusing to loop or pad the scene with repeated clips.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What turns an entire river vivid crimson overnight?",
+          "matched_clip_count": 1,
+          "source_ids": [
+            "px358693"
+          ],
+          "searches": [
+            "red-discolored river water",
+            "algal bloom river surface"
+          ],
+          "clips": [
+            {
+              "source_id": "px358693",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "red-discolored river water",
+                "algal bloom river surface"
+              ],
+              "search_query_plan": [
+                "red-discolored river water",
+                "algal bloom river surface",
+                "river water",
+                "river algae",
+                "river bloom"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 4.37,
+          "available_duration_seconds": 7.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: According to NOAA and the US EPA, discolored waterways are often caused by harmful algal blooms or cyanobacteria, fueled by nutrient runoff, warm temperatures, and stagnant waters.",
+          "matched_clip_count": 1,
+          "source_ids": [
+            "px2780"
+          ],
+          "searches": [
+            "cyanobacteria algal bloom lake",
+            "nutrient runoff river water"
+          ],
+          "clips": [
+            {
+              "source_id": "px2780",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "cyanobacteria algal bloom lake",
+                "nutrient runoff river water"
+              ],
+              "search_query_plan": [
+                "cyanobacteria algal bloom lake",
+                "nutrient runoff river water",
+                "algae cyanobacteria",
+                "algae bloom",
+                "algae lake"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 14.79,
+          "available_duration_seconds": 7.0,
+          "status": "failed",
+          "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 2 (14.6s required). Refusing to loop or pad the scene with repeated clips."
+        }
+      ]
     }
   ]
 }
