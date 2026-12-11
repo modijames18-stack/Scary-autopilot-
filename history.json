@@ -4077,6 +4077,292 @@
       "failed_stage": "script and evidence validation",
       "error": "Configured AI provider unavailable; safe documentary generation stopped. Gemini API request failed after bounded retries; inspect redacted workflow diagnostics.",
       "review_manifest_file": "episode_review.json"
+    },
+    {
+      "time": "2026-12-11T05:56:32Z",
+      "github_run_id": "48724382864",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Red or discolored rivers and harmful algal blooms",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Crimson Currents: Investigating Discolored Rivers",
+      "source_count": 3,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "Only 7.0s of unique, scene-matched footage is available for narration scene 5 (8.1s required). Refusing to loop or pad the scene with repeated clips.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when a vital river suddenly shifts into an alarming shade of crimson?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px358693",
+            "px37088"
+          ],
+          "searches": [
+            "red-discolored river water aerial",
+            "river algal bloom discolored stream",
+            "water sampling discolored river"
+          ],
+          "clips": [
+            {
+              "source_id": "px37088",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "red-discolored river water aerial",
+                "river algal bloom discolored stream",
+                "water sampling discolored river"
+              ],
+              "search_query_plan": [
+                "red-discolored river water aerial",
+                "river algal bloom discolored stream",
+                "water sampling discolored river",
+                "river water",
+                "river algae",
+                "river bloom"
+              ]
+            },
+            {
+              "source_id": "px358693",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "red-discolored river water aerial",
+                "river algal bloom discolored stream",
+                "water sampling discolored river"
+              ],
+              "search_query_plan": [
+                "red-discolored river water aerial",
+                "river algal bloom discolored stream",
+                "water sampling discolored river",
+                "river water",
+                "river algae",
+                "river bloom"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 7.26,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: According to the US EPA and NOAA, water discoloration stems from diverse sources, including sediment, minerals, or harmful algal blooms.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px163869",
+            "px244839"
+          ],
+          "searches": [
+            "harmful algal bloom river survey",
+            "discolored lake water testing",
+            "microscope algae sediment analysis"
+          ],
+          "clips": [
+            {
+              "source_id": "px244839",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "harmful algal bloom river survey",
+                "discolored lake water testing",
+                "microscope algae sediment analysis"
+              ],
+              "search_query_plan": [
+                "harmful algal bloom river survey",
+                "discolored lake water testing",
+                "microscope algae sediment analysis",
+                "sediment algae bloom",
+                "harmful algae bloom",
+                "sediment algae river"
+              ]
+            },
+            {
+              "source_id": "px163869",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "harmful algal bloom river survey",
+                "discolored lake water testing",
+                "microscope algae sediment analysis"
+              ],
+              "search_query_plan": [
+                "harmful algal bloom river survey",
+                "discolored lake water testing",
+                "microscope algae sediment analysis",
+                "sediment algae bloom",
+                "harmful algae bloom",
+                "sediment algae river"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 10.79,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "These blooms produce red, green, or blue hues and can release dangerous cyanotoxins under warm, nutrient-rich conditions.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px43480",
+            "px64084"
+          ],
+          "searches": [
+            "cyanobacteria bloom lake surface",
+            "microscope cyanobacteria nutrient culture",
+            "algae bloom redtide water hue"
+          ],
+          "clips": [
+            {
+              "source_id": "px64084",
+              "provider": "pixabay",
+              "file": "scene_03_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "cyanobacteria bloom lake surface",
+                "microscope cyanobacteria nutrient culture",
+                "algae bloom redtide water hue"
+              ],
+              "search_query_plan": [
+                "cyanobacteria bloom lake surface",
+                "microscope cyanobacteria nutrient culture",
+                "algae bloom redtide water hue",
+                "bloom cyanobacteria",
+                "bloom lake",
+                "bloom algae"
+              ]
+            },
+            {
+              "source_id": "px43480",
+              "provider": "pixabay",
+              "file": "scene_03_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "cyanobacteria bloom lake surface",
+                "microscope cyanobacteria nutrient culture",
+                "algae bloom redtide water hue"
+              ],
+              "search_query_plan": [
+                "cyanobacteria bloom lake surface",
+                "microscope cyanobacteria nutrient culture",
+                "algae bloom redtide water hue",
+                "bloom cyanobacteria",
+                "bloom lake",
+                "bloom algae"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 8.77,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 4,
+          "narration": "FORECAST: As temperatures climb and agricultural runoff continues, stagnant freshwater bodies may experience more frequent and prolonged bloom events, though the severity depends on regional water management.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px292827",
+            "px360527"
+          ],
+          "searches": [
+            "agricultural runoff lake algal bloom",
+            "nutrient runoff stagnant river water",
+            "lake bloom water sampling warm weather"
+          ],
+          "clips": [
+            {
+              "source_id": "px292827",
+              "provider": "pixabay",
+              "file": "scene_04_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "agricultural runoff lake algal bloom",
+                "nutrient runoff stagnant river water",
+                "lake bloom water sampling warm weather"
+              ],
+              "search_query_plan": [
+                "agricultural runoff lake algal bloom",
+                "nutrient runoff stagnant river water",
+                "lake bloom water sampling warm weather",
+                "agricultural bloom runoff",
+                "stagnant bloom runoff",
+                "agricultural bloom lake"
+              ]
+            },
+            {
+              "source_id": "px360527",
+              "provider": "pixabay",
+              "file": "scene_04_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "agricultural runoff lake algal bloom",
+                "nutrient runoff stagnant river water",
+                "lake bloom water sampling warm weather"
+              ],
+              "search_query_plan": [
+                "agricultural runoff lake algal bloom",
+                "nutrient runoff stagnant river water",
+                "lake bloom water sampling warm weather",
+                "agricultural bloom runoff",
+                "stagnant bloom runoff",
+                "agricultural bloom lake"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 13.81,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 5,
+          "narration": "WHAT-IF: What if toxic blooms repeatedly overwhelm municipal filtration systems, cutting off drinking supplies for millions?",
+          "matched_clip_count": 1,
+          "source_ids": [
+            "px379415"
+          ],
+          "searches": [
+            "toxic algal bloom lake water treatment plant",
+            "water filtration facility algae testing",
+            "cyanobacteria bloom drinking water reservoir"
+          ],
+          "clips": [
+            {
+              "source_id": "px379415",
+              "provider": "pixabay",
+              "file": "scene_05_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "toxic algal bloom lake water treatment plant",
+                "water filtration facility algae testing",
+                "cyanobacteria bloom drinking water reservoir"
+              ],
+              "search_query_plan": [
+                "toxic algal bloom lake water treatment plant",
+                "water filtration facility algae testing",
+                "cyanobacteria bloom drinking water reservoir",
+                "toxic bloom algae",
+                "filtration bloom algae",
+                "drinking bloom algae"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 8.27,
+          "available_duration_seconds": 7.0,
+          "status": "failed",
+          "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 5 (8.1s required). Refusing to loop or pad the scene with repeated clips."
+        }
+      ]
     }
   ]
 }
