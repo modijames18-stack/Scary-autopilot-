@@ -4363,6 +4363,447 @@
           "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 5 (8.1s required). Refusing to loop or pad the scene with repeated clips."
         }
       ]
+    },
+    {
+      "time": "2026-12-11T23:41:07Z",
+      "github_run_id": "48899757423",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Water scarcity and drying rivers",
+      "status": "completed_with_delivery_issues",
+      "generated": true,
+      "platforms": {
+        "youtube": {
+          "status": "skipped",
+          "reason": "upload switch is off"
+        },
+        "facebook": {
+          "status": "skipped",
+          "reason": "publishing switch is off"
+        },
+        "instagram": {
+          "status": "skipped",
+          "reason": "publishing switch is off"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "reason": "inbox upload switch is off"
+        }
+      },
+      "title": "Drying Rivers: Inside the World's Growing Water Crisis",
+      "source_count": 3,
+      "visual_scene_count": 6,
+      "video_file": "final_short.mp4",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "duration_seconds": 67.3,
+      "visual_clip_count": 15,
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when the major river basins supporting billions of people begin running dry?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px89769",
+            "px89835"
+          ],
+          "searches": [
+            "dry river basin cracked earth",
+            "river drought aerial view",
+            "dry riverbed receding water"
+          ],
+          "clips": [
+            {
+              "source_id": "px89835",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "dry river basin cracked earth",
+                "river drought aerial view",
+                "dry riverbed receding water"
+              ],
+              "search_query_plan": [
+                "dry river basin cracked earth",
+                "river drought aerial view",
+                "dry riverbed receding water",
+                "dry river",
+                "dry water",
+                "dry aquifer"
+              ]
+            },
+            {
+              "source_id": "px89769",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "dry river basin cracked earth",
+                "river drought aerial view",
+                "dry riverbed receding water"
+              ],
+              "search_query_plan": [
+                "dry river basin cracked earth",
+                "river drought aerial view",
+                "dry riverbed receding water",
+                "dry river",
+                "dry water",
+                "dry aquifer"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 7.23,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: UN-Water reports that water stress is already substantial in multiple global regions, while a UN University report highlights severe strain in overused river basins and aquifers due to pollution, overuse, and climate pressures.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px240320",
+            "px271161",
+            "px358693"
+          ],
+          "searches": [
+            "polluted river water sampling",
+            "groundwater aquifer well monitor",
+            "industrial canal water pollution"
+          ],
+          "clips": [
+            {
+              "source_id": "px358693",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "polluted river water sampling",
+                "groundwater aquifer well monitor",
+                "industrial canal water pollution"
+              ],
+              "search_query_plan": [
+                "polluted river water sampling",
+                "groundwater aquifer well monitor",
+                "industrial canal water pollution",
+                "pollution aquifer groundwater",
+                "pollution aquifer well",
+                "pollution aquifer monitor"
+              ]
+            },
+            {
+              "source_id": "px271161",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "polluted river water sampling",
+                "groundwater aquifer well monitor",
+                "industrial canal water pollution"
+              ],
+              "search_query_plan": [
+                "polluted river water sampling",
+                "groundwater aquifer well monitor",
+                "industrial canal water pollution",
+                "pollution aquifer groundwater",
+                "pollution aquifer well",
+                "pollution aquifer monitor"
+              ]
+            },
+            {
+              "source_id": "px240320",
+              "provider": "pixabay",
+              "file": "scene_02_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "polluted river water sampling",
+                "groundwater aquifer well monitor",
+                "industrial canal water pollution"
+              ],
+              "search_query_plan": [
+                "polluted river water sampling",
+                "groundwater aquifer well monitor",
+                "industrial canal water pollution",
+                "pollution aquifer groundwater",
+                "pollution aquifer well",
+                "pollution aquifer monitor"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 17.28,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "FORECAST: As global temperatures rise, regional water scarcity could intensify, potentially threatening agricultural yield and urban supplies, though exact impacts depend on local resource management and climate mitigation.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px89831",
+            "px89833",
+            "px89838"
+          ],
+          "searches": [
+            "farmer inspecting drought crop field",
+            "agricultural crop irrigation water shortage",
+            "dry reservoir water intake pipe"
+          ],
+          "clips": [
+            {
+              "source_id": "px89838",
+              "provider": "pixabay",
+              "file": "scene_03_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "farmer inspecting drought crop field",
+                "agricultural crop irrigation water shortage",
+                "dry reservoir water intake pipe"
+              ],
+              "search_query_plan": [
+                "farmer inspecting drought crop field",
+                "agricultural crop irrigation water shortage",
+                "dry reservoir water intake pipe",
+                "agricultural water crop",
+                "agricultural water irrigation",
+                "agricultural water dry"
+              ]
+            },
+            {
+              "source_id": "px89831",
+              "provider": "pixabay",
+              "file": "scene_03_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "farmer inspecting drought crop field",
+                "agricultural crop irrigation water shortage",
+                "dry reservoir water intake pipe"
+              ],
+              "search_query_plan": [
+                "farmer inspecting drought crop field",
+                "agricultural crop irrigation water shortage",
+                "dry reservoir water intake pipe",
+                "agricultural water crop",
+                "agricultural water irrigation",
+                "agricultural water dry"
+              ]
+            },
+            {
+              "source_id": "px89833",
+              "provider": "pixabay",
+              "file": "scene_03_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "farmer inspecting drought crop field",
+                "agricultural crop irrigation water shortage",
+                "dry reservoir water intake pipe"
+              ],
+              "search_query_plan": [
+                "farmer inspecting drought crop field",
+                "agricultural crop irrigation water shortage",
+                "dry reservoir water intake pipe",
+                "agricultural water crop",
+                "agricultural water irrigation",
+                "agricultural water dry"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 14.26,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 4,
+          "narration": "WHAT-IF: Under a severe hypothetical scenario, critical river flows could drop below operational thresholds for entire months, forcing emergency water rationing across major economic zones.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px186517",
+            "px37748",
+            "px89773"
+          ],
+          "searches": [
+            "drought river bed low water dam",
+            "dam reservoir low water levels",
+            "canal dry riverbed emergency water"
+          ],
+          "clips": [
+            {
+              "source_id": "px37748",
+              "provider": "pixabay",
+              "file": "scene_04_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "drought river bed low water dam",
+                "dam reservoir low water levels",
+                "canal dry riverbed emergency water"
+              ],
+              "search_query_plan": [
+                "drought river bed low water dam",
+                "dam reservoir low water levels",
+                "canal dry riverbed emergency water",
+                "emergency river drought",
+                "emergency river water",
+                "emergency river dam"
+              ]
+            },
+            {
+              "source_id": "px186517",
+              "provider": "pixabay",
+              "file": "scene_04_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "drought river bed low water dam",
+                "dam reservoir low water levels",
+                "canal dry riverbed emergency water"
+              ],
+              "search_query_plan": [
+                "drought river bed low water dam",
+                "dam reservoir low water levels",
+                "canal dry riverbed emergency water",
+                "emergency river drought",
+                "emergency river water",
+                "emergency river dam"
+              ]
+            },
+            {
+              "source_id": "px89773",
+              "provider": "pixabay",
+              "file": "scene_04_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "drought river bed low water dam",
+                "dam reservoir low water levels",
+                "canal dry riverbed emergency water"
+              ],
+              "search_query_plan": [
+                "drought river bed low water dam",
+                "dam reservoir low water levels",
+                "canal dry riverbed emergency water",
+                "emergency river drought",
+                "emergency river water",
+                "emergency river dam"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 12.76,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 5,
+          "narration": "SOLUTIONS: Addressing this crisis requires accelerating efficiency in agricultural irrigation, restoring natural watershed ecosystems, and expanding industrial water recycling.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px199294",
+            "px231246"
+          ],
+          "searches": [
+            "agricultural irrigation water canal",
+            "farmer crop drip irrigation pipe",
+            "watershed wetland restoration water"
+          ],
+          "clips": [
+            {
+              "source_id": "px231246",
+              "provider": "pixabay",
+              "file": "scene_05_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "agricultural irrigation water canal",
+                "farmer crop drip irrigation pipe",
+                "watershed wetland restoration water"
+              ],
+              "search_query_plan": [
+                "agricultural irrigation water canal",
+                "farmer crop drip irrigation pipe",
+                "watershed wetland restoration water",
+                "agricultural irrigation water",
+                "agricultural irrigation canal",
+                "agricultural irrigation farmer"
+              ]
+            },
+            {
+              "source_id": "px199294",
+              "provider": "pixabay",
+              "file": "scene_05_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "agricultural irrigation water canal",
+                "farmer crop drip irrigation pipe",
+                "watershed wetland restoration water"
+              ],
+              "search_query_plan": [
+                "agricultural irrigation water canal",
+                "farmer crop drip irrigation pipe",
+                "watershed wetland restoration water",
+                "agricultural irrigation water",
+                "agricultural irrigation canal",
+                "agricultural irrigation farmer"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 9.74,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 6,
+          "narration": "How can communities better balance their water consumption before local rivers reach the brink?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px206008",
+            "px268414"
+          ],
+          "searches": [
+            "community water reservoir monitor",
+            "river water level gauge drought",
+            "municipal canal river water diversion"
+          ],
+          "clips": [
+            {
+              "source_id": "px268414",
+              "provider": "pixabay",
+              "file": "scene_06_clip_00.mp4",
+              "duration_seconds": 5.0,
+              "search_keywords": [
+                "community water reservoir monitor",
+                "river water level gauge drought",
+                "municipal canal river water diversion"
+              ],
+              "search_query_plan": [
+                "community water reservoir monitor",
+                "river water level gauge drought",
+                "municipal canal river water diversion",
+                "river water",
+                "river drought",
+                "river canal"
+              ]
+            },
+            {
+              "source_id": "px206008",
+              "provider": "pixabay",
+              "file": "scene_06_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "community water reservoir monitor",
+                "river water level gauge drought",
+                "municipal canal river water diversion"
+              ],
+              "search_query_plan": [
+                "community water reservoir monitor",
+                "river water level gauge drought",
+                "municipal canal river water diversion",
+                "river water",
+                "river drought",
+                "river canal"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 7.23,
+          "available_duration_seconds": 12.0,
+          "status": "matched"
+        }
+      ],
+      "completed_at": "2026-12-11T23:44:51Z"
     }
   ]
 }
