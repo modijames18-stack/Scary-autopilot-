@@ -4821,6 +4821,258 @@
       "source_count": 2,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-13T05:59:54Z",
+      "github_run_id": "49074330575",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Climate change, extreme weather and food security",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Fragile Harvests: How Climate Extremes Threaten Global Food Supplies",
+      "source_count": 3,
+      "visual_scene_count": 6,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 4: ['drought stricken wheat crop across dry farm', 'failed crop harvest during extreme heatwave', 'farmer examining withered crop during drought']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when the weather patterns feeding humanity permanently shift?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px22070",
+            "px78"
+          ],
+          "searches": [
+            "unpredictable storm weather over farm fields",
+            "crop damage from erratic rainfall weather",
+            "farmer monitoring shifting weather patterns"
+          ],
+          "clips": [
+            {
+              "source_id": "px22070",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "unpredictable storm weather over farm fields",
+                "crop damage from erratic rainfall weather",
+                "farmer monitoring shifting weather patterns"
+              ],
+              "search_query_plan": [
+                "unpredictable storm weather over farm fields",
+                "crop damage from erratic rainfall weather",
+                "farmer monitoring shifting weather patterns",
+                "patterns weather storm",
+                "patterns weather farm",
+                "patterns weather crop"
+              ]
+            },
+            {
+              "source_id": "px78",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "unpredictable storm weather over farm fields",
+                "crop damage from erratic rainfall weather",
+                "farmer monitoring shifting weather patterns"
+              ],
+              "search_query_plan": [
+                "unpredictable storm weather over farm fields",
+                "crop damage from erratic rainfall weather",
+                "farmer monitoring shifting weather patterns",
+                "patterns weather storm",
+                "patterns weather farm",
+                "patterns weather crop"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 5.43,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: The Intergovernmental Panel on Climate Change documents that climate change has already caused substantial impacts on global food and water security, driven by observed increases in heat extremes, heavy precipitation, and regional droughts.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px11053",
+            "px89769",
+            "px89833"
+          ],
+          "searches": [
+            "climate drought parched cracked earth farm",
+            "heavy rainfall flood covering floodplain crops",
+            "heatwave weather impacts on farmer livestock"
+          ],
+          "clips": [
+            {
+              "source_id": "px89833",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "climate drought parched cracked earth farm",
+                "heavy rainfall flood covering floodplain crops",
+                "heatwave weather impacts on farmer livestock"
+              ],
+              "search_query_plan": [
+                "climate drought parched cracked earth farm",
+                "heavy rainfall flood covering floodplain crops",
+                "heatwave weather impacts on farmer livestock",
+                "heavy climate drought",
+                "heavy climate farm",
+                "heavy climate crop"
+              ]
+            },
+            {
+              "source_id": "px11053",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "climate drought parched cracked earth farm",
+                "heavy rainfall flood covering floodplain crops",
+                "heatwave weather impacts on farmer livestock"
+              ],
+              "search_query_plan": [
+                "climate drought parched cracked earth farm",
+                "heavy rainfall flood covering floodplain crops",
+                "heatwave weather impacts on farmer livestock",
+                "heavy climate drought",
+                "heavy climate farm",
+                "heavy climate crop"
+              ]
+            },
+            {
+              "source_id": "px89769",
+              "provider": "pixabay",
+              "file": "scene_02_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "climate drought parched cracked earth farm",
+                "heavy rainfall flood covering floodplain crops",
+                "heatwave weather impacts on farmer livestock"
+              ],
+              "search_query_plan": [
+                "climate drought parched cracked earth farm",
+                "heavy rainfall flood covering floodplain crops",
+                "heatwave weather impacts on farmer livestock",
+                "heavy climate drought",
+                "heavy climate farm",
+                "heavy climate crop"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 17.99,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "FORECAST: As weather variability intensifies, crop yields could face compounding regional disruptions, though the exact severity depends heavily on local adaptation measures and emissions trajectories.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px232561",
+            "px238827",
+            "px42085"
+          ],
+          "searches": [
+            "weather variability impact on corn crop yield",
+            "emission monitoring tower over dry farm crop",
+            "farmer inspecting drought stressed crop field"
+          ],
+          "clips": [
+            {
+              "source_id": "px232561",
+              "provider": "pixabay",
+              "file": "scene_03_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "weather variability impact on corn crop yield",
+                "emission monitoring tower over dry farm crop",
+                "farmer inspecting drought stressed crop field"
+              ],
+              "search_query_plan": [
+                "weather variability impact on corn crop yield",
+                "emission monitoring tower over dry farm crop",
+                "farmer inspecting drought stressed crop field",
+                "variability crop weather",
+                "variability crop emission",
+                "variability crop farm"
+              ]
+            },
+            {
+              "source_id": "px42085",
+              "provider": "pixabay",
+              "file": "scene_03_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "weather variability impact on corn crop yield",
+                "emission monitoring tower over dry farm crop",
+                "farmer inspecting drought stressed crop field"
+              ],
+              "search_query_plan": [
+                "weather variability impact on corn crop yield",
+                "emission monitoring tower over dry farm crop",
+                "farmer inspecting drought stressed crop field",
+                "variability crop weather",
+                "variability crop emission",
+                "variability crop farm"
+              ]
+            },
+            {
+              "source_id": "px238827",
+              "provider": "pixabay",
+              "file": "scene_03_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "weather variability impact on corn crop yield",
+                "emission monitoring tower over dry farm crop",
+                "farmer inspecting drought stressed crop field"
+              ],
+              "search_query_plan": [
+                "weather variability impact on corn crop yield",
+                "emission monitoring tower over dry farm crop",
+                "farmer inspecting drought stressed crop field",
+                "variability crop weather",
+                "variability crop emission",
+                "variability crop farm"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 13.28,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 4,
+          "narration": "WHAT-IF: Under an extreme, hypothetical scenario, simultaneous multi-breadbasket failures occur across several continents, triggering sudden international export bans and severe supply deficits.",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "drought stricken wheat crop across dry farm",
+            "failed crop harvest during extreme heatwave",
+            "farmer examining withered crop during drought"
+          ],
+          "expanded_search_query_plan": [
+            "drought stricken wheat crop across dry farm",
+            "failed crop harvest during extreme heatwave",
+            "farmer examining withered crop during drought"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 11.71,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 4: ['drought stricken wheat crop across dry farm', 'failed crop harvest during extreme heatwave', 'farmer examining withered crop during drought']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
