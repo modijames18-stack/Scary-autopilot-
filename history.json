@@ -5605,6 +5605,45 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-20T19:22:39Z",
+      "github_run_id": "50669023825",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Ocean warming, sea-level rise and glacier loss",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Vanishing Ice and Rising Seas: The Ocean Heat Threat",
+      "source_count": 2,
+      "visual_scene_count": 6,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 1: ['ocean warming thermal sensor marine probe', 'open sea water warming temperature buoy']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when the planet's vast thermal buffer finally reaches its limit?",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "ocean warming thermal sensor marine probe",
+            "open sea water warming temperature buoy"
+          ],
+          "expanded_search_query_plan": [
+            "ocean warming thermal sensor marine probe",
+            "open sea water warming temperature buoy"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 6.19,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 1: ['ocean warming thermal sensor marine probe', 'open sea water warming temperature buoy']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
