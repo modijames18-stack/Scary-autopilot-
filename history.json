@@ -5588,6 +5588,23 @@
       "failed_stage": "script and evidence validation",
       "error": "SOLUTIONS section must name at least two concrete actions, such as conserving, repairing, monitoring, funding, regulating, training, or restoring.",
       "review_manifest_file": "episode_review.json"
+    },
+    {
+      "time": "2026-12-20T12:29:10Z",
+      "github_run_id": "50625136902",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Power-grid resilience and worldwide blackout scenarios",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene planning could not complete safely: Gemini API timed out after bounded retries. Check provider availability or configure ANTHROPIC_API_KEY with AI_PROVIDER=anthropic.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 3,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
