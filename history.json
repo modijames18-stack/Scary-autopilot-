@@ -5574,6 +5574,20 @@
           "failure": "No unused stock footage passed the relevance check for narration scene 1: ['office employee computer tasks', 'workplace ai software automation']. Refusing repeated or unrelated filler footage."
         }
       ]
+    },
+    {
+      "time": "2026-12-20T05:12:23Z",
+      "github_run_id": "50584612120",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Climate change, extreme weather and food security",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "script and evidence validation",
+      "error": "SOLUTIONS section must name at least two concrete actions, such as conserving, repairing, monitoring, funding, regulating, training, or restoring.",
+      "review_manifest_file": "episode_review.json"
     }
   ]
 }
