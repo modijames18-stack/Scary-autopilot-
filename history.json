@@ -5661,6 +5661,427 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-21T10:45:14Z",
+      "github_run_id": "50783206688",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Air pollution and health",
+      "status": "completed_with_delivery_issues",
+      "generated": true,
+      "platforms": {
+        "youtube": {
+          "status": "skipped",
+          "reason": "upload switch is off"
+        },
+        "facebook": {
+          "status": "skipped",
+          "reason": "publishing switch is off"
+        },
+        "instagram": {
+          "status": "skipped",
+          "reason": "publishing switch is off"
+        },
+        "tiktok": {
+          "status": "skipped",
+          "reason": "inbox upload switch is off"
+        }
+      },
+      "title": "The Invisible Hazard: Air Quality and Public Health",
+      "source_count": 3,
+      "visual_scene_count": 6,
+      "video_file": "final_short.mp4",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "duration_seconds": 63.62,
+      "visual_clip_count": 14,
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What if the very air we breathe every day carried an invisible toll on our long-term health?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px199788",
+            "px4360"
+          ],
+          "searches": [
+            "commuter pedestrian mask urban street",
+            "lung health medical monitor air",
+            "respiratory health pollution urban air"
+          ],
+          "clips": [
+            {
+              "source_id": "px4360",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "commuter pedestrian mask urban street",
+                "lung health medical monitor air",
+                "respiratory health pollution urban air"
+              ],
+              "search_query_plan": [
+                "commuter pedestrian mask urban street",
+                "lung health medical monitor air",
+                "respiratory health pollution urban air",
+                "air lung",
+                "air health",
+                "air medical"
+              ]
+            },
+            {
+              "source_id": "px199788",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "commuter pedestrian mask urban street",
+                "lung health medical monitor air",
+                "respiratory health pollution urban air"
+              ],
+              "search_query_plan": [
+                "commuter pedestrian mask urban street",
+                "lung health medical monitor air",
+                "respiratory health pollution urban air",
+                "air lung",
+                "air health",
+                "air medical"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 8.09,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: According to the World Health Organization, ambient and household air pollution represent major environmental health risks, with evidence linking exposure to respiratory, cardiovascular, cerebrovascular, reproductive, and metabolic health effects.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px4058",
+            "px8449",
+            "px88240"
+          ],
+          "searches": [
+            "respiratory health medical monitor lung",
+            "air quality pollution health researcher",
+            "medical laboratory researcher particulate lung"
+          ],
+          "clips": [
+            {
+              "source_id": "px8449",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 6.0,
+              "search_keywords": [
+                "respiratory health medical monitor lung",
+                "air quality pollution health researcher",
+                "medical laboratory researcher particulate lung"
+              ],
+              "search_query_plan": [
+                "respiratory health medical monitor lung",
+                "air quality pollution health researcher",
+                "medical laboratory researcher particulate lung",
+                "air pollution",
+                "air health",
+                "air researcher"
+              ]
+            },
+            {
+              "source_id": "px88240",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "respiratory health medical monitor lung",
+                "air quality pollution health researcher",
+                "medical laboratory researcher particulate lung"
+              ],
+              "search_query_plan": [
+                "respiratory health medical monitor lung",
+                "air quality pollution health researcher",
+                "medical laboratory researcher particulate lung",
+                "air pollution",
+                "air health",
+                "air researcher"
+              ]
+            },
+            {
+              "source_id": "px4058",
+              "provider": "pixabay",
+              "file": "scene_02_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "respiratory health medical monitor lung",
+                "air quality pollution health researcher",
+                "medical laboratory researcher particulate lung"
+              ],
+              "search_query_plan": [
+                "respiratory health medical monitor lung",
+                "air quality pollution health researcher",
+                "medical laboratory researcher particulate lung",
+                "air pollution",
+                "air health",
+                "air researcher"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 14.13,
+          "available_duration_seconds": 20.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "FORECAST: As industrial activity and urban populations shift, health burdens may continue to rise in vulnerable regions depending heavily on local energy sources and emission controls, though outcomes are not inevitable and vary widely by pollutant and place.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px19627",
+            "px21115",
+            "px242521"
+          ],
+          "searches": [
+            "factory industrial emission smoke stack",
+            "urban traffic vehicle exhaust smog",
+            "industrial factory air pollution monitor"
+          ],
+          "clips": [
+            {
+              "source_id": "px242521",
+              "provider": "pixabay",
+              "file": "scene_03_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "factory industrial emission smoke stack",
+                "urban traffic vehicle exhaust smog",
+                "industrial factory air pollution monitor"
+              ],
+              "search_query_plan": [
+                "factory industrial emission smoke stack",
+                "urban traffic vehicle exhaust smog",
+                "industrial factory air pollution monitor",
+                "emission factory",
+                "emission industrial",
+                "emission air"
+              ]
+            },
+            {
+              "source_id": "px19627",
+              "provider": "pixabay",
+              "file": "scene_03_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "factory industrial emission smoke stack",
+                "urban traffic vehicle exhaust smog",
+                "industrial factory air pollution monitor"
+              ],
+              "search_query_plan": [
+                "factory industrial emission smoke stack",
+                "urban traffic vehicle exhaust smog",
+                "industrial factory air pollution monitor",
+                "emission factory",
+                "emission industrial",
+                "emission air"
+              ]
+            },
+            {
+              "source_id": "px21115",
+              "provider": "pixabay",
+              "file": "scene_03_clip_02.mp4",
+              "duration_seconds": 6.0,
+              "search_keywords": [
+                "factory industrial emission smoke stack",
+                "urban traffic vehicle exhaust smog",
+                "industrial factory air pollution monitor"
+              ],
+              "search_query_plan": [
+                "factory industrial emission smoke stack",
+                "urban traffic vehicle exhaust smog",
+                "industrial factory air pollution monitor",
+                "emission factory",
+                "emission industrial",
+                "emission air"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 17.85,
+          "available_duration_seconds": 20.0,
+          "status": "matched"
+        },
+        {
+          "scene": 4,
+          "narration": "WHAT-IF: Under a high-emissions future scenario with limited policy intervention, urban centers could face severe cumulative health pressures that overwhelm local healthcare infrastructure.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px18241",
+            "px21782"
+          ],
+          "searches": [
+            "urban smog city traffic emission",
+            "medical hospital health infrastructure city",
+            "haze pollution urban street commuter"
+          ],
+          "clips": [
+            {
+              "source_id": "px18241",
+              "provider": "pixabay",
+              "file": "scene_04_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "urban smog city traffic emission",
+                "medical hospital health infrastructure city",
+                "haze pollution urban street commuter"
+              ],
+              "search_query_plan": [
+                "urban smog city traffic emission",
+                "medical hospital health infrastructure city",
+                "haze pollution urban street commuter",
+                "emission urban",
+                "emission smog",
+                "emission city"
+              ]
+            },
+            {
+              "source_id": "px21782",
+              "provider": "pixabay",
+              "file": "scene_04_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "urban smog city traffic emission",
+                "medical hospital health infrastructure city",
+                "haze pollution urban street commuter"
+              ],
+              "search_query_plan": [
+                "urban smog city traffic emission",
+                "medical hospital health infrastructure city",
+                "haze pollution urban street commuter",
+                "emission urban",
+                "emission smog",
+                "emission city"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 10.88,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 5,
+          "narration": "SOLUTIONS: Transitioning to clean household cooking fuels and strengthening outdoor emissions standards are vital steps to reduce exposure.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px197283",
+            "px91333"
+          ],
+          "searches": [
+            "factory emission control industrial equipment",
+            "clean energy urban traffic vehicle",
+            "air quality monitor laboratory researcher"
+          ],
+          "clips": [
+            {
+              "source_id": "px197283",
+              "provider": "pixabay",
+              "file": "scene_05_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "factory emission control industrial equipment",
+                "clean energy urban traffic vehicle",
+                "air quality monitor laboratory researcher"
+              ],
+              "search_query_plan": [
+                "factory emission control industrial equipment",
+                "clean energy urban traffic vehicle",
+                "air quality monitor laboratory researcher",
+                "clean emission factory",
+                "clean emission industrial",
+                "clean emission air"
+              ]
+            },
+            {
+              "source_id": "px91333",
+              "provider": "pixabay",
+              "file": "scene_05_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "factory emission control industrial equipment",
+                "clean energy urban traffic vehicle",
+                "air quality monitor laboratory researcher"
+              ],
+              "search_query_plan": [
+                "factory emission control industrial equipment",
+                "clean energy urban traffic vehicle",
+                "air quality monitor laboratory researcher",
+                "clean emission factory",
+                "clean emission industrial",
+                "clean emission air"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 8.56,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 6,
+          "narration": "How can your local community accelerate the shift toward cleaner air?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px172779",
+            "px34128"
+          ],
+          "searches": [
+            "urban street commuter pedestrian air",
+            "city traffic vehicle emission street",
+            "monitor air quality urban street"
+          ],
+          "clips": [
+            {
+              "source_id": "px34128",
+              "provider": "pixabay",
+              "file": "scene_06_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "urban street commuter pedestrian air",
+                "city traffic vehicle emission street",
+                "monitor air quality urban street"
+              ],
+              "search_query_plan": [
+                "urban street commuter pedestrian air",
+                "city traffic vehicle emission street",
+                "monitor air quality urban street",
+                "air urban",
+                "air street",
+                "air commuter"
+              ]
+            },
+            {
+              "source_id": "px172779",
+              "provider": "pixabay",
+              "file": "scene_06_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "urban street commuter pedestrian air",
+                "city traffic vehicle emission street",
+                "monitor air quality urban street"
+              ],
+              "search_query_plan": [
+                "urban street commuter pedestrian air",
+                "city traffic vehicle emission street",
+                "monitor air quality urban street",
+                "air urban",
+                "air street",
+                "air commuter"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 5.31,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        }
+      ],
+      "completed_at": "2026-12-21T10:47:36Z"
     }
   ]
 }
