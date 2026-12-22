@@ -6113,6 +6113,20 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-22T10:23:56Z",
+      "github_run_id": "51033117257",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Water scarcity and drying rivers",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "script and evidence validation",
+      "error": "Short-script length repair did not produce 125-145 words; got 117. Refusing to publish an incomplete script.",
+      "review_manifest_file": "episode_review.json"
     }
   ]
 }
