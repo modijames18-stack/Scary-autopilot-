@@ -6127,6 +6127,23 @@
       "failed_stage": "script and evidence validation",
       "error": "Short-script length repair did not produce 125-145 words; got 117. Refusing to publish an incomplete script.",
       "review_manifest_file": "episode_review.json"
+    },
+    {
+      "time": "2026-12-22T19:25:25Z",
+      "github_run_id": "51148360187",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "AI and jobs",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene plan failed strict validation after one targeted repair: AI footage plan contains an invalid scene object.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 2,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
