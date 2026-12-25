@@ -6264,6 +6264,23 @@
           "failure": "No unused stock footage passed the relevance check for narration scene 1: ['fiber optic strand cable damage', 'glass fiber cable technician repair', 'optic cable glass core splicing']. Refusing repeated or unrelated filler footage."
         }
       ]
+    },
+    {
+      "time": "2026-12-25T01:24:46Z",
+      "github_run_id": "51701333336",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Red or discolored rivers and harmful algal blooms",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene planning could not complete safely: Gemini API request failed after bounded retries; inspect redacted workflow diagnostics.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 3,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
