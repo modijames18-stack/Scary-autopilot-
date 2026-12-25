@@ -6281,6 +6281,23 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-25T10:43:14Z",
+      "github_run_id": "51772284364",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Water scarcity and drying rivers",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene planning could not complete safely: Gemini API request failed after bounded retries; inspect redacted workflow diagnostics.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 3,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
