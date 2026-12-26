@@ -6346,6 +6346,47 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-26T17:43:23Z",
+      "github_run_id": "51984361645",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Ocean warming, sea-level rise and glacier loss",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Unseen Depths: The Cascading Risks of Ocean Warming",
+      "source_count": 2,
+      "visual_scene_count": 6,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 1: ['ocean warming thermal sensor', 'underwater ocean heat measurement', 'marine sea temperature monitoring']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when our oceans store heat at unprecedented levels?",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "ocean warming thermal sensor",
+            "underwater ocean heat measurement",
+            "marine sea temperature monitoring"
+          ],
+          "expanded_search_query_plan": [
+            "ocean warming thermal sensor",
+            "underwater ocean heat measurement",
+            "marine sea temperature monitoring"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 5.26,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 1: ['ocean warming thermal sensor', 'underwater ocean heat measurement', 'marine sea temperature monitoring']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
