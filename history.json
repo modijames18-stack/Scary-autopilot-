@@ -6940,6 +6940,23 @@
           "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 6 (9.9s required). Refusing to loop or pad the scene with repeated clips."
         }
       ]
+    },
+    {
+      "time": "2026-12-30T20:10:49Z",
+      "github_run_id": "52798315020",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Internet infrastructure and global connectivity",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene plan failed strict validation after one targeted repair: AI footage plan contains an invalid scene object.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 3,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
