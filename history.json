@@ -6589,6 +6589,357 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-30T06:41:34Z",
+      "github_run_id": "52696536603",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Air pollution and health",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Breathing the Invisible: How Air Pollution Harms Human Biology",
+      "source_count": 3,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "Only 7.0s of unique, scene-matched footage is available for narration scene 6 (9.9s required). Refusing to loop or pad the scene with repeated clips.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What if the greatest threat to your cardiovascular system is entering through your lungs right now?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px119969",
+            "px4058"
+          ],
+          "searches": [
+            "medical lung scan respiratory clinic",
+            "pedestrian wearing mask urban air pollution"
+          ],
+          "clips": [
+            {
+              "source_id": "px119969",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "medical lung scan respiratory clinic",
+                "pedestrian wearing mask urban air pollution"
+              ],
+              "search_query_plan": [
+                "medical lung scan respiratory clinic",
+                "pedestrian wearing mask urban air pollution",
+                "lung medical",
+                "lung respiratory",
+                "lung air"
+              ]
+            },
+            {
+              "source_id": "px4058",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "medical lung scan respiratory clinic",
+                "pedestrian wearing mask urban air pollution"
+              ],
+              "search_query_plan": [
+                "medical lung scan respiratory clinic",
+                "pedestrian wearing mask urban air pollution",
+                "lung medical",
+                "lung respiratory",
+                "lung air"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 8.08,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: The World Health Organization identifies both ambient and household air pollution as major environmental health hazards.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px214600",
+            "px79307"
+          ],
+          "searches": [
+            "urban air pollution city haze",
+            "household cooking air health hazards"
+          ],
+          "clips": [
+            {
+              "source_id": "px79307",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "urban air pollution city haze",
+                "household cooking air health hazards"
+              ],
+              "search_query_plan": [
+                "urban air pollution city haze",
+                "household cooking air health hazards",
+                "household air urban",
+                "hazards air urban",
+                "household air pollution"
+              ]
+            },
+            {
+              "source_id": "px214600",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "urban air pollution city haze",
+                "household cooking air health hazards"
+              ],
+              "search_query_plan": [
+                "urban air pollution city haze",
+                "household cooking air health hazards",
+                "household air urban",
+                "hazards air urban",
+                "household air pollution"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 8.58,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "Its technical brief links exposure to respiratory, cardiovascular, cerebrovascular, reproductive, and metabolic conditions, noting that health burdens vary significantly by pollutant, geography, and access to clean energy.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px37720",
+            "px40353",
+            "px5448"
+          ],
+          "searches": [
+            "medical researcher laboratory respiratory health",
+            "scientist monitor airquality particulate emissions"
+          ],
+          "clips": [
+            {
+              "source_id": "px40353",
+              "provider": "pixabay",
+              "file": "scene_03_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "medical researcher laboratory respiratory health",
+                "scientist monitor airquality particulate emissions"
+              ],
+              "search_query_plan": [
+                "medical researcher laboratory respiratory health",
+                "scientist monitor airquality particulate emissions",
+                "health medical",
+                "health researcher",
+                "health laboratory"
+              ]
+            },
+            {
+              "source_id": "px37720",
+              "provider": "pixabay",
+              "file": "scene_03_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "medical researcher laboratory respiratory health",
+                "scientist monitor airquality particulate emissions"
+              ],
+              "search_query_plan": [
+                "medical researcher laboratory respiratory health",
+                "scientist monitor airquality particulate emissions",
+                "health medical",
+                "health researcher",
+                "health laboratory"
+              ]
+            },
+            {
+              "source_id": "px5448",
+              "provider": "pixabay",
+              "file": "scene_03_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "medical researcher laboratory respiratory health",
+                "scientist monitor airquality particulate emissions"
+              ],
+              "search_query_plan": [
+                "medical researcher laboratory respiratory health",
+                "scientist monitor airquality particulate emissions",
+                "health medical",
+                "health researcher",
+                "health laboratory"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 13.5,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 4,
+          "narration": "FORECAST: As urban density grows, chronic exposure could expand chronic illness burdens in vulnerable populations, though the exact trajectory depends on policy implementation and rapid transitions away from polluting fuels.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px21115",
+            "px53902",
+            "px9005"
+          ],
+          "searches": [
+            "urban traffic exhaust commuter health",
+            "industrial factory smoke city air"
+          ],
+          "clips": [
+            {
+              "source_id": "px9005",
+              "provider": "pixabay",
+              "file": "scene_04_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "urban traffic exhaust commuter health",
+                "industrial factory smoke city air"
+              ],
+              "search_query_plan": [
+                "urban traffic exhaust commuter health",
+                "industrial factory smoke city air",
+                "urban traffic",
+                "urban exhaust",
+                "urban commuter"
+              ]
+            },
+            {
+              "source_id": "px53902",
+              "provider": "pixabay",
+              "file": "scene_04_clip_01.mp4",
+              "duration_seconds": 5.0,
+              "search_keywords": [
+                "urban traffic exhaust commuter health",
+                "industrial factory smoke city air"
+              ],
+              "search_query_plan": [
+                "urban traffic exhaust commuter health",
+                "industrial factory smoke city air",
+                "urban traffic",
+                "urban exhaust",
+                "urban commuter"
+              ]
+            },
+            {
+              "source_id": "px21115",
+              "provider": "pixabay",
+              "file": "scene_04_clip_02.mp4",
+              "duration_seconds": 6.0,
+              "search_keywords": [
+                "urban traffic exhaust commuter health",
+                "industrial factory smoke city air"
+              ],
+              "search_query_plan": [
+                "urban traffic exhaust commuter health",
+                "industrial factory smoke city air",
+                "urban traffic",
+                "urban exhaust",
+                "urban commuter"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 14.98,
+          "available_duration_seconds": 18.0,
+          "status": "matched"
+        },
+        {
+          "scene": 5,
+          "narration": "WHAT-IF: What if unmitigated emissions push airborne particulate levels to thresholds that permanently reduce global life expectancy across entire metropolitan regions?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px238542",
+            "px88240"
+          ],
+          "searches": [
+            "city smog particulate haze traffic",
+            "industrial emission factory air pollution"
+          ],
+          "clips": [
+            {
+              "source_id": "px88240",
+              "provider": "pixabay",
+              "file": "scene_05_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "city smog particulate haze traffic",
+                "industrial emission factory air pollution"
+              ],
+              "search_query_plan": [
+                "city smog particulate haze traffic",
+                "industrial emission factory air pollution",
+                "emission industrial",
+                "emission factory",
+                "emission air"
+              ]
+            },
+            {
+              "source_id": "px238542",
+              "provider": "pixabay",
+              "file": "scene_05_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "city smog particulate haze traffic",
+                "industrial emission factory air pollution"
+              ],
+              "search_query_plan": [
+                "city smog particulate haze traffic",
+                "industrial emission factory air pollution",
+                "emission industrial",
+                "emission factory",
+                "emission air"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 10.55,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 6,
+          "narration": "SOLUTIONS: Transitioning urban transit networks to zero-emission infrastructure and expanding universal access to clean household cooking fuels are vital steps.",
+          "matched_clip_count": 1,
+          "source_ids": [
+            "px142755"
+          ],
+          "searches": [
+            "electric bus urban transit street zero emission",
+            "city commuter vehicle exhaust monitor"
+          ],
+          "clips": [
+            {
+              "source_id": "px142755",
+              "provider": "pixabay",
+              "file": "scene_06_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "electric bus urban transit street zero emission",
+                "city commuter vehicle exhaust monitor"
+              ],
+              "search_query_plan": [
+                "electric bus urban transit street zero emission",
+                "city commuter vehicle exhaust monitor",
+                "transit emission bus",
+                "zero emission bus",
+                "transit emission urban"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 10.05,
+          "available_duration_seconds": 7.0,
+          "status": "failed",
+          "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 6 (9.9s required). Refusing to loop or pad the scene with repeated clips."
+        }
+      ]
     }
   ]
 }
