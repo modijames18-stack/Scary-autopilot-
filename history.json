@@ -6957,6 +6957,164 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2026-12-30T23:42:08Z",
+      "github_run_id": "52864027379",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Red or discolored rivers and harmful algal blooms",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Crimson Currents: Investigating Discolored Rivers and Algal Toxins",
+      "source_count": 3,
+      "visual_scene_count": 8,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 3: ['agricultural runoff algal bloom river', 'algal bloom warm lake water', 'cyanobacteria bloom agricultural runoff']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What causes an entire river to suddenly turn crimson or emerald green?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px314",
+            "px89450"
+          ],
+          "searches": [
+            "red discolored river water",
+            "green algal bloom river",
+            "river water testing aerial"
+          ],
+          "clips": [
+            {
+              "source_id": "px314",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "red discolored river water",
+                "green algal bloom river",
+                "river water testing aerial"
+              ],
+              "search_query_plan": [
+                "red discolored river water",
+                "green algal bloom river",
+                "river water testing aerial",
+                "green river water",
+                "green river algae",
+                "green river bloom"
+              ]
+            },
+            {
+              "source_id": "px89450",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "red discolored river water",
+                "green algal bloom river",
+                "river water testing aerial"
+              ],
+              "search_query_plan": [
+                "red discolored river water",
+                "green algal bloom river",
+                "river water testing aerial",
+                "green river water",
+                "green river algae",
+                "green river bloom"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 6.74,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: Water discoloration arises from several natural and chemical factors.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px356398",
+            "px37088"
+          ],
+          "searches": [
+            "chemical water discoloration lake",
+            "water sampling discolored river",
+            "limnologist river water testing"
+          ],
+          "clips": [
+            {
+              "source_id": "px37088",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "chemical water discoloration lake",
+                "water sampling discolored river",
+                "limnologist river water testing"
+              ],
+              "search_query_plan": [
+                "chemical water discoloration lake",
+                "water sampling discolored river",
+                "limnologist river water testing",
+                "discoloration water lake",
+                "chemical water lake",
+                "discoloration water sampling"
+              ]
+            },
+            {
+              "source_id": "px356398",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "chemical water discoloration lake",
+                "water sampling discolored river",
+                "limnologist river water testing"
+              ],
+              "search_query_plan": [
+                "chemical water discoloration lake",
+                "water sampling discolored river",
+                "limnologist river water testing",
+                "discoloration water lake",
+                "chemical water lake",
+                "discoloration water sampling"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 5.65,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "According to the US EPA and NOAA, harmful algal blooms can turn waterways red, brown, green, or blue when excess agricultural runoff, warm temperatures, and stagnant conditions combine.",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "agricultural runoff algal bloom river",
+            "algal bloom warm lake water",
+            "cyanobacteria bloom agricultural runoff"
+          ],
+          "expanded_search_query_plan": [
+            "agricultural runoff algal bloom river",
+            "algal bloom warm lake water",
+            "cyanobacteria bloom agricultural runoff",
+            "agricultural algae runoff",
+            "warm algae runoff",
+            "agricultural algae bloom"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 15.46,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 3: ['agricultural runoff algal bloom river', 'algal bloom warm lake water', 'cyanobacteria bloom agricultural runoff']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
