@@ -7154,6 +7154,274 @@
           "failure": "No unused stock footage passed the relevance check for narration scene 1: ['dry river delta ocean coast aerial', 'drought dried river bed sea mouth']. Refusing repeated or unrelated filler footage."
         }
       ]
+    },
+    {
+      "time": "2026-12-31T17:17:28Z",
+      "github_run_id": "53006800956",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "AI and jobs",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "When Generative AI Meets the Workplace: Transformation or Displacement?",
+      "source_count": 2,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 5: ['classroom worker reskilling training computer', 'employee training reskilling software classroom']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "Are algorithms coming for your livelihood, or is the workplace simply evolving?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px2988",
+            "px6395"
+          ],
+          "searches": [
+            "office employee computer algorithm interface",
+            "workplace automation computer screen"
+          ],
+          "clips": [
+            {
+              "source_id": "px6395",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "office employee computer algorithm interface",
+                "workplace automation computer screen"
+              ],
+              "search_query_plan": [
+                "office employee computer algorithm interface",
+                "workplace automation computer screen",
+                "algorithm office",
+                "algorithm employee",
+                "algorithm computer"
+              ]
+            },
+            {
+              "source_id": "px2988",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "office employee computer algorithm interface",
+                "workplace automation computer screen"
+              ],
+              "search_query_plan": [
+                "office employee computer algorithm interface",
+                "workplace automation computer screen",
+                "algorithm office",
+                "algorithm employee",
+                "algorithm computer"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 6.31,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: The International Labour Organization's empirical review shows that measured productivity gains from generative AI are real, but large-scale job displacement remains limited so far, with about one in four workers globally in occupations with some exposure.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px107425",
+            "px154950",
+            "px174086"
+          ],
+          "searches": [
+            "office worker ai computer software",
+            "warehouse worker automation robot logistics"
+          ],
+          "clips": [
+            {
+              "source_id": "px107425",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "office worker ai computer software",
+                "warehouse worker automation robot logistics"
+              ],
+              "search_query_plan": [
+                "office worker ai computer software",
+                "warehouse worker automation robot logistics",
+                "ai office",
+                "ai worker",
+                "ai computer"
+              ]
+            },
+            {
+              "source_id": "px154950",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "office worker ai computer software",
+                "warehouse worker automation robot logistics"
+              ],
+              "search_query_plan": [
+                "office worker ai computer software",
+                "warehouse worker automation robot logistics",
+                "ai office",
+                "ai worker",
+                "ai computer"
+              ]
+            },
+            {
+              "source_id": "px174086",
+              "provider": "pixabay",
+              "file": "scene_02_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "office worker ai computer software",
+                "warehouse worker automation robot logistics"
+              ],
+              "search_query_plan": [
+                "office worker ai computer software",
+                "warehouse worker automation robot logistics",
+                "ai office",
+                "ai worker",
+                "ai computer"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 19.03,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "FORECAST: As capabilities expand, job transformation is likely to outpace wholesale redundancy, though younger workers may face fewer traditional entry opportunities and rising inequality.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px46283",
+            "px7269"
+          ],
+          "searches": [
+            "young worker office computer training",
+            "factory assembly robot production line"
+          ],
+          "clips": [
+            {
+              "source_id": "px7269",
+              "provider": "pixabay",
+              "file": "scene_03_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "young worker office computer training",
+                "factory assembly robot production line"
+              ],
+              "search_query_plan": [
+                "young worker office computer training",
+                "factory assembly robot production line",
+                "worker office",
+                "worker computer",
+                "worker training"
+              ]
+            },
+            {
+              "source_id": "px46283",
+              "provider": "pixabay",
+              "file": "scene_03_clip_01.mp4",
+              "duration_seconds": 6.0,
+              "search_keywords": [
+                "young worker office computer training",
+                "factory assembly robot production line"
+              ],
+              "search_query_plan": [
+                "young worker office computer training",
+                "factory assembly robot production line",
+                "worker office",
+                "worker computer",
+                "worker training"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 12.42,
+          "available_duration_seconds": 13.0,
+          "status": "matched"
+        },
+        {
+          "scene": 4,
+          "narration": "WHAT-IF: Under some scenarios, if deployment outpaces protective labor policies, worker autonomy and job quality could erode significantly.",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px262484",
+            "px267359"
+          ],
+          "searches": [
+            "factory worker production monitoring automation",
+            "warehouse employee software scanner tracking"
+          ],
+          "clips": [
+            {
+              "source_id": "px267359",
+              "provider": "pixabay",
+              "file": "scene_04_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "factory worker production monitoring automation",
+                "warehouse employee software scanner tracking"
+              ],
+              "search_query_plan": [
+                "factory worker production monitoring automation",
+                "warehouse employee software scanner tracking",
+                "worker factory",
+                "worker production",
+                "worker automation"
+              ]
+            },
+            {
+              "source_id": "px262484",
+              "provider": "pixabay",
+              "file": "scene_04_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "factory worker production monitoring automation",
+                "warehouse employee software scanner tracking"
+              ],
+              "search_query_plan": [
+                "factory worker production monitoring automation",
+                "warehouse employee software scanner tracking",
+                "worker factory",
+                "worker production",
+                "worker automation"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 9.36,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 5,
+          "narration": "SOLUTIONS: First, governments and industries must invest in continuous reskilling programs.",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "classroom worker reskilling training computer",
+            "employee training reskilling software classroom"
+          ],
+          "expanded_search_query_plan": [
+            "classroom worker reskilling training computer",
+            "employee training reskilling software classroom",
+            "reskilling classroom",
+            "reskilling worker",
+            "reskilling training"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 5.8,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 5: ['classroom worker reskilling training computer', 'employee training reskilling software classroom']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
