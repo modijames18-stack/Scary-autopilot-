@@ -7422,6 +7422,198 @@
           "failure": "No unused stock footage passed the relevance check for narration scene 5: ['classroom worker reskilling training computer', 'employee training reskilling software classroom']. Refusing repeated or unrelated filler footage."
         }
       ]
+    },
+    {
+      "time": "2026-12-31T23:41:26Z",
+      "github_run_id": "53056877273",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Climate change, extreme weather and food security",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Farming on the Edge: How Climate Extremes Threaten Food Security",
+      "source_count": 3,
+      "visual_scene_count": 6,
+      "failed_stage": "scene footage and rendering",
+      "error": "Only 7.0s of unique, scene-matched footage is available for narration scene 3 (11.2s required). Refusing to loop or pad the scene with repeated clips.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when the weather systems feeding our planet become entirely unpredictable?",
+          "matched_clip_count": 2,
+          "source_ids": [
+            "px112799",
+            "px22070"
+          ],
+          "searches": [
+            "meteorological radar monitoring storm weather",
+            "satellite tracking severe storm weather front",
+            "weather station anemometer during storm rainfall"
+          ],
+          "clips": [
+            {
+              "source_id": "px22070",
+              "provider": "pixabay",
+              "file": "scene_01_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "meteorological radar monitoring storm weather",
+                "satellite tracking severe storm weather front",
+                "weather station anemometer during storm rainfall"
+              ],
+              "search_query_plan": [
+                "meteorological radar monitoring storm weather",
+                "satellite tracking severe storm weather front",
+                "weather station anemometer during storm rainfall",
+                "weather storm",
+                "weather rainfall",
+                "weather climate"
+              ]
+            },
+            {
+              "source_id": "px112799",
+              "provider": "pixabay",
+              "file": "scene_01_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "meteorological radar monitoring storm weather",
+                "satellite tracking severe storm weather front",
+                "weather station anemometer during storm rainfall"
+              ],
+              "search_query_plan": [
+                "meteorological radar monitoring storm weather",
+                "satellite tracking severe storm weather front",
+                "weather station anemometer during storm rainfall",
+                "weather storm",
+                "weather rainfall",
+                "weather climate"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 6.33,
+          "available_duration_seconds": 14.0,
+          "status": "matched"
+        },
+        {
+          "scene": 2,
+          "narration": "FACT: The IPCC reports that climate change has already caused substantial impacts on water and food security, with heat extremes, heavy precipitation, and droughts disrupting global crop yields.",
+          "matched_clip_count": 3,
+          "source_ids": [
+            "px53788",
+            "px89769",
+            "px89835"
+          ],
+          "searches": [
+            "parched crop soil during heatwave drought",
+            "farmer inspecting damaged crop during climate drought",
+            "flooded farm field after heavy rainfall flood"
+          ],
+          "clips": [
+            {
+              "source_id": "px89835",
+              "provider": "pixabay",
+              "file": "scene_02_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "parched crop soil during heatwave drought",
+                "farmer inspecting damaged crop during climate drought",
+                "flooded farm field after heavy rainfall flood"
+              ],
+              "search_query_plan": [
+                "parched crop soil during heatwave drought",
+                "farmer inspecting damaged crop during climate drought",
+                "flooded farm field after heavy rainfall flood",
+                "heavy climate farmer",
+                "heavy climate crop",
+                "heavy climate drought"
+              ]
+            },
+            {
+              "source_id": "px53788",
+              "provider": "pixabay",
+              "file": "scene_02_clip_01.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "parched crop soil during heatwave drought",
+                "farmer inspecting damaged crop during climate drought",
+                "flooded farm field after heavy rainfall flood"
+              ],
+              "search_query_plan": [
+                "parched crop soil during heatwave drought",
+                "farmer inspecting damaged crop during climate drought",
+                "flooded farm field after heavy rainfall flood",
+                "heavy climate farmer",
+                "heavy climate crop",
+                "heavy climate drought"
+              ]
+            },
+            {
+              "source_id": "px89769",
+              "provider": "pixabay",
+              "file": "scene_02_clip_02.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "parched crop soil during heatwave drought",
+                "farmer inspecting damaged crop during climate drought",
+                "flooded farm field after heavy rainfall flood"
+              ],
+              "search_query_plan": [
+                "parched crop soil during heatwave drought",
+                "farmer inspecting damaged crop during climate drought",
+                "flooded farm field after heavy rainfall flood",
+                "heavy climate farmer",
+                "heavy climate crop",
+                "heavy climate drought"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 14.51,
+          "available_duration_seconds": 21.0,
+          "status": "matched"
+        },
+        {
+          "scene": 3,
+          "narration": "FORECAST: As temperatures rise, agricultural regions could face compound risks, though the precise severity depends on regional adaptation efforts and emission pathways.",
+          "matched_clip_count": 1,
+          "source_ids": [
+            "px99867"
+          ],
+          "searches": [
+            "smokestack industrial emission near agricultural farm",
+            "farmer checking dry soil under heatwave climate conditions",
+            "farm combine harvester working dry crop field"
+          ],
+          "clips": [
+            {
+              "source_id": "px99867",
+              "provider": "pixabay",
+              "file": "scene_03_clip_00.mp4",
+              "duration_seconds": 7.0,
+              "search_keywords": [
+                "smokestack industrial emission near agricultural farm",
+                "farmer checking dry soil under heatwave climate conditions",
+                "farm combine harvester working dry crop field"
+              ],
+              "search_query_plan": [
+                "smokestack industrial emission near agricultural farm",
+                "farmer checking dry soil under heatwave climate conditions",
+                "farm combine harvester working dry crop field",
+                "agricultural emission farm",
+                "agricultural emission climate",
+                "agricultural emission crop"
+              ]
+            }
+          ],
+          "required_coverage_seconds": 11.44,
+          "available_duration_seconds": 7.0,
+          "status": "failed",
+          "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 3 (11.2s required). Refusing to loop or pad the scene with repeated clips."
+        }
+      ]
     }
   ]
 }
