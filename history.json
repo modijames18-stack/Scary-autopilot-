@@ -7115,6 +7115,45 @@
           "failure": "No unused stock footage passed the relevance check for narration scene 3: ['agricultural runoff algal bloom river', 'algal bloom warm lake water', 'cyanobacteria bloom agricultural runoff']. Refusing repeated or unrelated filler footage."
         }
       ]
+    },
+    {
+      "time": "2026-12-31T06:37:30Z",
+      "github_run_id": "52917053443",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Water scarcity and drying rivers",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Drying Basins: The Escalating Reality of Global Water Stress",
+      "source_count": 3,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 1: ['dry river delta ocean coast aerial', 'drought dried river bed sea mouth']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when vital freshwater arteries stop reaching the sea?",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "dry river delta ocean coast aerial",
+            "drought dried river bed sea mouth"
+          ],
+          "expanded_search_query_plan": [
+            "dry river delta ocean coast aerial",
+            "drought dried river bed sea mouth"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 5.29,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 1: ['dry river delta ocean coast aerial', 'drought dried river bed sea mouth']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
