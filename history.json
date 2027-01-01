@@ -7631,6 +7631,45 @@
       "source_count": 3,
       "visual_scene_count": 0,
       "visual_clip_audit": []
+    },
+    {
+      "time": "2027-01-01T17:32:08Z",
+      "github_run_id": "53173684215",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Ocean warming, sea-level rise and glacier loss",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "title": "Rising Tides: Tracking Ocean Heat and Glacier Loss",
+      "source_count": 2,
+      "visual_scene_count": 7,
+      "failed_stage": "scene footage and rendering",
+      "error": "No unused stock footage passed the relevance check for narration scene 1: ['ocean warming iceberg collapse', 'glacier retreat coastal sea water']. Refusing repeated or unrelated filler footage.",
+      "review_manifest_file": "episode_review.json",
+      "captions_file": "captions.srt",
+      "visual_clip_audit": [
+        {
+          "scene": 1,
+          "narration": "What happens when our global oceans reach record-breaking temperatures and ice sheets retreat faster than expected?",
+          "matched_clip_count": 0,
+          "source_ids": [],
+          "searches": [
+            "ocean warming iceberg collapse",
+            "glacier retreat coastal sea water"
+          ],
+          "expanded_search_query_plan": [
+            "ocean warming iceberg collapse",
+            "glacier retreat coastal sea water"
+          ],
+          "clips": [],
+          "required_coverage_seconds": 8.35,
+          "available_duration_seconds": 0.0,
+          "status": "failed",
+          "failure": "No unused stock footage passed the relevance check for narration scene 1: ['ocean warming iceberg collapse', 'glacier retreat coastal sea water']. Refusing repeated or unrelated filler footage."
+        }
+      ]
     }
   ]
 }
