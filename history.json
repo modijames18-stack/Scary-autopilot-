@@ -7670,6 +7670,23 @@
           "failure": "No unused stock footage passed the relevance check for narration scene 1: ['ocean warming iceberg collapse', 'glacier retreat coastal sea water']. Refusing repeated or unrelated filler footage."
         }
       ]
+    },
+    {
+      "time": "2027-01-01T23:47:58Z",
+      "github_run_id": "53218459401",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Global AI governance and concentration of power",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene plan failed strict validation after one targeted repair: AI footage plan contains an invalid scene object.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 3,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
