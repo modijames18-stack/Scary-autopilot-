@@ -7614,6 +7614,23 @@
           "failure": "Only 7.0s of unique, scene-matched footage is available for narration scene 3 (11.2s required). Refusing to loop or pad the scene with repeated clips."
         }
       ]
+    },
+    {
+      "time": "2027-01-01T07:05:11Z",
+      "github_run_id": "53104462640",
+      "github_run_attempt": "1",
+      "github_event": "schedule",
+      "format": "short",
+      "topic": "Power-grid resilience and worldwide blackout scenarios",
+      "status": "generation_failed",
+      "generated": false,
+      "platforms": {},
+      "failed_stage": "scene planning",
+      "error": "Scene planning could not complete safely: Gemini API timed out after bounded retries. Check provider availability or configure ANTHROPIC_API_KEY with AI_PROVIDER=anthropic.",
+      "review_manifest_file": "episode_review.json",
+      "source_count": 3,
+      "visual_scene_count": 0,
+      "visual_clip_audit": []
     }
   ]
 }
